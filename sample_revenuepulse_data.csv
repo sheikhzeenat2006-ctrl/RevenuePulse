@@ -1,0 +1,1501 @@
+Transaction_ID,Date,Branch,Deposit_Type,Revenue_Source,Customer_Segment,Channel,Deposit_Amount_INR,Revenue_INR,Estimated_Cost_INR
+RP-00001,2025-02-26,Nagpur Central,Savings,Service Charges,Corporate,ATM,90966.62,475.9,298.95
+RP-00002,2026-05-09,Mumbai West,Savings,Processing Fees,SME,Mobile Banking,257510.57,2725.25,1601.41
+RP-00003,2026-02-22,Nagpur Central,Current,Service Charges,SME,Internet Banking,14205.33,64.01,36.01
+RP-00004,2025-10-08,Nashik Main,Savings,Commissions,Premium,Internet Banking,27663.17,405.81,235.31
+RP-00005,2025-10-04,Delhi Central,Savings,Commissions,Corporate,Branch,45050.82,651.27,222.04
+RP-00006,2026-07-02,Mumbai West,Savings,Interest Income,Premium,Internet Banking,341807.17,22082.22,11664.59
+RP-00007,2025-02-24,Delhi Central,Fixed Deposit,Processing Fees,SME,Mobile Banking,125517.31,1147.85,503.53
+RP-00008,2026-03-21,Delhi Central,Fixed Deposit,Interest Income,SME,Internet Banking,189514.28,8681.8,4426.35
+RP-00009,2025-05-09,Nagpur Central,Savings,Commissions,Premium,Mobile Banking,37453.79,530.62,126.76
+RP-00010,2025-03-02,Nashik Main,Savings,Service Charges,Corporate,ATM,38116.19,201.75,104.04
+RP-00011,2025-12-02,Nashik Main,Savings,Interest Income,Retail,Branch,144443.2,6661.19,4188.53
+RP-00012,2026-09-15,Mumbai West,Savings,Interest Income,Corporate,Branch,103728.6,8328.71,2509.7
+RP-00013,2026-04-15,Aurangabad,Savings,Interest Income,Retail,Mobile Banking,157381.49,13330.31,8572.46
+RP-00014,2026-05-01,Mumbai West,Savings,Service Charges,Premium,Branch,84160.39,272.12,92.3
+RP-00015,2026-04-03,Nagpur Central,Savings,Interest Income,Retail,Branch,125044.15,8269.03,2066.12
+RP-00016,2026-05-17,Nashik Main,Recurring Deposit,Interest Income,Premium,Internet Banking,112916.2,9537.75,1966.14
+RP-00017,2025-11-24,Pune City,Current,Commissions,Premium,ATM,191205.16,3033.64,1645.69
+RP-00018,2025-03-23,Mumbai West,Fixed Deposit,Service Charges,Retail,Internet Banking,196017.07,579.83,247.83
+RP-00019,2026-06-20,Nashik Main,Savings,Interest Income,Corporate,Mobile Banking,24912.1,1448.13,439.6
+RP-00020,2025-10-15,Aurangabad,Savings,Interest Income,Retail,ATM,14615.26,1081.76,491.36
+RP-00021,2025-11-16,Pune City,Recurring Deposit,Investment Income,SME,Mobile Banking,231302.95,6517.7,2059.92
+RP-00022,2025-08-25,Mumbai West,Savings,Service Charges,SME,Branch,270916.61,950.74,355.75
+RP-00023,2025-04-27,Nagpur Central,Fixed Deposit,Processing Fees,Corporate,ATM,41459.42,221.0,128.47
+RP-00024,2026-08-15,Mumbai West,Recurring Deposit,Interest Income,Premium,Internet Banking,20315.51,1000.24,484.2
+RP-00025,2026-05-14,Nashik Main,Current,Interest Income,SME,Mobile Banking,107385.41,7284.6,3869.58
+RP-00026,2026-02-15,Nashik Main,Savings,Interest Income,SME,Internet Banking,217773.87,15672.23,6923.16
+RP-00027,2025-09-14,Pune City,Current,Service Charges,Retail,Internet Banking,454955.71,2009.52,1297.54
+RP-00028,2026-06-09,Nagpur Central,Savings,Interest Income,Premium,Branch,153100.97,11890.65,3218.86
+RP-00029,2025-12-14,Nashik Main,Savings,Interest Income,SME,Branch,71972.6,4400.79,1237.26
+RP-00030,2025-10-10,Nashik Main,Savings,Service Charges,SME,Internet Banking,46204.8,155.51,30.52
+RP-00031,2025-10-15,Nagpur Central,Recurring Deposit,Investment Income,Retail,Branch,99681.32,2305.8,984.6
+RP-00032,2025-05-25,Nashik Main,Fixed Deposit,Service Charges,SME,Internet Banking,76544.3,243.3,111.11
+RP-00033,2025-02-28,Nagpur Central,Savings,Processing Fees,Corporate,Mobile Banking,41655.65,289.48,148.5
+RP-00034,2025-12-20,Mumbai West,Savings,Processing Fees,Premium,Branch,563229.41,3490.87,1109.13
+RP-00035,2026-07-21,Nashik Main,Fixed Deposit,Interest Income,SME,Internet Banking,450175.66,19432.54,3033.97
+RP-00036,2025-02-10,Aurangabad,Recurring Deposit,Interest Income,Corporate,Mobile Banking,259274.18,12811.74,5971.74
+RP-00037,2026-07-02,Aurangabad,Savings,Processing Fees,Premium,Mobile Banking,45128.86,403.01,261.69
+RP-00038,2026-06-13,Aurangabad,Savings,Interest Income,SME,Branch,204181.88,14475.71,4303.26
+RP-00039,2025-06-26,Pune City,Fixed Deposit,Processing Fees,SME,Internet Banking,170021.89,1775.0,429.49
+RP-00040,2026-02-08,Delhi Central,Recurring Deposit,Commissions,Retail,ATM,143797.85,2085.73,606.71
+RP-00041,2025-04-16,Mumbai West,Recurring Deposit,Investment Income,Premium,Internet Banking,285562.29,10468.72,3797.09
+RP-00042,2026-04-29,Mumbai West,Savings,Interest Income,Retail,Branch,169408.03,8217.78,2263.64
+RP-00043,2026-03-23,Aurangabad,Savings,Interest Income,Retail,ATM,185166.76,12575.65,4067.97
+RP-00044,2025-08-15,Pune City,Current,Interest Income,Retail,Branch,169629.23,7642.23,3585.0
+RP-00045,2025-02-13,Nagpur Central,Savings,Interest Income,Corporate,Mobile Banking,131883.3,8157.68,2630.96
+RP-00046,2026-09-12,Aurangabad,Recurring Deposit,Interest Income,SME,Branch,21675.34,1300.67,452.67
+RP-00047,2025-10-12,Nashik Main,Savings,Interest Income,Corporate,ATM,105987.66,6541.08,1112.09
+RP-00048,2026-07-24,Nashik Main,Fixed Deposit,Service Charges,Corporate,Branch,61527.34,208.18,126.77
+RP-00049,2026-03-09,Nagpur Central,Recurring Deposit,Processing Fees,Retail,Internet Banking,33260.81,300.7,106.28
+RP-00050,2026-05-12,Nashik Main,Recurring Deposit,Investment Income,SME,Branch,412315.51,17875.17,5614.09
+RP-00051,2026-04-30,Pune City,Fixed Deposit,Interest Income,Retail,Branch,429186.16,33140.69,6404.18
+RP-00052,2025-05-05,Nashik Main,Recurring Deposit,Interest Income,Retail,Internet Banking,313431.94,22194.97,10367.08
+RP-00053,2025-08-21,Nashik Main,Savings,Interest Income,SME,ATM,122630.54,8184.94,4762.92
+RP-00054,2025-10-25,Aurangabad,Savings,Interest Income,SME,Branch,311150.3,13586.17,2317.48
+RP-00055,2025-11-14,Delhi Central,Savings,Interest Income,Retail,Branch,99732.33,7494.24,1668.49
+RP-00056,2025-01-28,Pune City,Recurring Deposit,Investment Income,SME,Mobile Banking,117286.82,4234.3,945.07
+RP-00057,2025-12-15,Nagpur Central,Recurring Deposit,Interest Income,SME,ATM,38970.08,2126.55,959.36
+RP-00058,2025-04-09,Nashik Main,Savings,Interest Income,Premium,Branch,138336.25,7908.24,4828.89
+RP-00059,2026-04-20,Delhi Central,Savings,Processing Fees,Corporate,Branch,103914.95,1084.81,400.17
+RP-00060,2026-03-12,Nagpur Central,Savings,Processing Fees,SME,Mobile Banking,32622.11,283.7,91.32
+RP-00061,2026-08-12,Mumbai West,Savings,Processing Fees,SME,Mobile Banking,94512.03,743.35,396.15
+RP-00062,2026-04-21,Mumbai West,Fixed Deposit,Interest Income,Retail,Branch,92247.45,6503.62,3390.24
+RP-00063,2025-08-22,Pune City,Savings,Commissions,SME,Internet Banking,454942.81,5129.68,1402.34
+RP-00064,2026-09-10,Nashik Main,Fixed Deposit,Interest Income,Corporate,Internet Banking,211098.75,13435.02,3095.61
+RP-00065,2025-09-20,Pune City,Current,Interest Income,Retail,Branch,99680.83,5528.21,1818.25
+RP-00066,2025-07-27,Mumbai West,Savings,Service Charges,Premium,Internet Banking,121962.54,467.31,251.32
+RP-00067,2026-08-01,Delhi Central,Savings,Commissions,Corporate,Branch,102496.15,1389.74,691.44
+RP-00068,2025-08-25,Mumbai West,Recurring Deposit,Interest Income,Premium,Internet Banking,83077.0,3660.98,1767.99
+RP-00069,2025-02-18,Nagpur Central,Fixed Deposit,Processing Fees,SME,Mobile Banking,39337.63,379.69,214.42
+RP-00070,2025-10-27,Delhi Central,Current,Interest Income,Premium,Branch,86821.18,4786.07,1381.09
+RP-00071,2026-05-23,Pune City,Savings,Interest Income,SME,Branch,52355.72,3838.01,1227.56
+RP-00072,2025-05-01,Aurangabad,Recurring Deposit,Interest Income,Premium,ATM,34106.11,2438.38,417.38
+RP-00073,2025-10-23,Aurangabad,Fixed Deposit,Service Charges,Corporate,Internet Banking,152441.86,674.91,394.4
+RP-00074,2025-03-24,Nashik Main,Fixed Deposit,Interest Income,Corporate,Internet Banking,137664.52,9625.48,4246.91
+RP-00075,2026-03-14,Nagpur Central,Fixed Deposit,Service Charges,Retail,Branch,21618.37,114.26,34.17
+RP-00076,2025-10-31,Delhi Central,Recurring Deposit,Interest Income,Premium,Branch,88940.07,5814.87,1074.05
+RP-00077,2025-07-30,Aurangabad,Savings,Commissions,Retail,Branch,230117.7,3210.48,1642.82
+RP-00078,2025-05-25,Mumbai West,Fixed Deposit,Commissions,Retail,Mobile Banking,242884.23,3333.77,1748.13
+RP-00079,2025-12-27,Delhi Central,Current,Interest Income,SME,Mobile Banking,236088.34,12512.72,6044.76
+RP-00080,2026-03-04,Aurangabad,Current,Interest Income,Premium,ATM,102035.52,5626.28,1417.21
+RP-00081,2026-08-23,Aurangabad,Recurring Deposit,Interest Income,Premium,ATM,48132.43,2962.2,1796.9
+RP-00082,2025-10-06,Pune City,Recurring Deposit,Commissions,Premium,Mobile Banking,39295.13,398.16,209.66
+RP-00083,2025-04-13,Nashik Main,Current,Interest Income,Corporate,Mobile Banking,132311.49,7798.02,3734.3
+RP-00084,2026-06-16,Pune City,Current,Processing Fees,Premium,Mobile Banking,136269.26,1006.95,478.77
+RP-00085,2026-02-06,Nagpur Central,Recurring Deposit,Interest Income,SME,Internet Banking,294852.78,20558.86,12380.11
+RP-00086,2026-03-23,Mumbai West,Recurring Deposit,Commissions,SME,Internet Banking,251445.79,2425.72,1489.76
+RP-00087,2025-03-04,Nagpur Central,Fixed Deposit,Processing Fees,Retail,Internet Banking,88221.47,856.1,383.38
+RP-00088,2025-07-19,Nagpur Central,Savings,Processing Fees,Premium,Branch,34283.69,262.28,93.98
+RP-00089,2026-05-05,Aurangabad,Savings,Investment Income,SME,Mobile Banking,75264.16,3014.55,1000.43
+RP-00090,2026-06-15,Nashik Main,Recurring Deposit,Interest Income,Retail,ATM,118734.66,5456.53,3053.14
+RP-00091,2025-10-05,Mumbai West,Fixed Deposit,Commissions,SME,Mobile Banking,83135.68,976.65,461.28
+RP-00092,2026-05-29,Pune City,Fixed Deposit,Interest Income,Corporate,Branch,60402.76,2629.57,496.02
+RP-00093,2026-06-21,Aurangabad,Fixed Deposit,Processing Fees,SME,Branch,122388.06,1099.67,243.13
+RP-00094,2025-09-05,Nashik Main,Current,Commissions,SME,Branch,64320.64,687.41,412.51
+RP-00095,2026-07-27,Nashik Main,Current,Service Charges,SME,ATM,57880.96,304.33,180.24
+RP-00096,2025-07-03,Pune City,Fixed Deposit,Service Charges,Corporate,Branch,128635.09,451.19,282.41
+RP-00097,2025-06-02,Nagpur Central,Savings,Interest Income,Corporate,Internet Banking,70144.05,4763.0,1733.38
+RP-00098,2026-03-12,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Mobile Banking,121478.03,6555.09,3553.06
+RP-00099,2026-02-11,Nagpur Central,Fixed Deposit,Interest Income,Retail,Branch,124520.22,8774.33,4949.71
+RP-00100,2025-03-31,Delhi Central,Fixed Deposit,Processing Fees,SME,ATM,37477.1,292.9,90.17
+RP-00101,2026-06-16,Mumbai West,Savings,Processing Fees,Corporate,Internet Banking,65574.69,477.09,106.23
+RP-00102,2025-05-08,Nashik Main,Fixed Deposit,Interest Income,Retail,ATM,335075.25,17262.36,11194.87
+RP-00103,2026-05-29,Delhi Central,Savings,Interest Income,Retail,ATM,36762.46,1739.75,287.25
+RP-00104,2025-01-05,Delhi Central,Savings,Interest Income,SME,ATM,16331.38,779.08,349.55
+RP-00105,2026-05-24,Pune City,Current,Interest Income,Corporate,Internet Banking,20280.83,1778.76,845.1
+RP-00106,2026-05-18,Mumbai West,Savings,Interest Income,Corporate,Internet Banking,101188.81,6173.54,3030.56
+RP-00107,2026-05-13,Mumbai West,Recurring Deposit,Commissions,Retail,Internet Banking,101344.38,792.13,220.06
+RP-00108,2026-03-01,Nagpur Central,Recurring Deposit,Processing Fees,Corporate,Mobile Banking,89324.47,941.16,480.73
+RP-00109,2025-10-28,Aurangabad,Savings,Interest Income,Retail,Branch,277079.95,11958.52,3087.69
+RP-00110,2026-03-26,Nashik Main,Fixed Deposit,Service Charges,Corporate,Mobile Banking,10179.09,50.0,28.23
+RP-00111,2025-06-26,Mumbai West,Current,Commissions,Corporate,Mobile Banking,138211.97,1911.03,496.02
+RP-00112,2026-05-14,Nashik Main,Fixed Deposit,Interest Income,Retail,Branch,372213.34,31215.4,15556.29
+RP-00113,2025-12-21,Aurangabad,Recurring Deposit,Interest Income,SME,ATM,37850.0,2826.88,1531.34
+RP-00114,2025-10-20,Nagpur Central,Current,Interest Income,Premium,ATM,71479.39,4527.86,1106.94
+RP-00115,2025-11-19,Nashik Main,Savings,Interest Income,SME,Mobile Banking,52054.26,4507.23,1212.41
+RP-00116,2025-12-29,Delhi Central,Savings,Service Charges,Corporate,Mobile Banking,46157.09,125.09,67.49
+RP-00117,2025-01-24,Aurangabad,Current,Investment Income,Corporate,ATM,74807.79,3510.64,677.55
+RP-00118,2025-03-31,Nashik Main,Recurring Deposit,Interest Income,Retail,Mobile Banking,332156.82,26870.6,6593.52
+RP-00119,2025-06-06,Nagpur Central,Current,Service Charges,Premium,Internet Banking,470607.02,2447.63,924.63
+RP-00120,2025-03-15,Aurangabad,Savings,Interest Income,SME,Internet Banking,74194.97,3994.82,2457.18
+RP-00121,2025-10-08,Aurangabad,Savings,Processing Fees,Premium,Mobile Banking,498471.24,2989.71,1288.38
+RP-00122,2026-03-03,Mumbai West,Recurring Deposit,Service Charges,SME,ATM,101746.53,453.51,155.94
+RP-00123,2026-02-22,Nashik Main,Savings,Interest Income,Corporate,Branch,438290.57,28805.16,18411.83
+RP-00124,2025-10-28,Nashik Main,Fixed Deposit,Interest Income,SME,Branch,91189.6,6023.45,2300.09
+RP-00125,2026-06-30,Nagpur Central,Fixed Deposit,Processing Fees,Premium,Internet Banking,110348.54,1145.18,420.13
+RP-00126,2025-12-27,Pune City,Savings,Investment Income,Retail,Internet Banking,134679.52,5110.01,1818.25
+RP-00127,2025-02-20,Aurangabad,Savings,Interest Income,Premium,ATM,1471842.58,83016.93,25410.66
+RP-00128,2026-05-04,Delhi Central,Savings,Interest Income,Retail,Internet Banking,203534.89,12304.3,3849.37
+RP-00129,2026-01-02,Pune City,Savings,Interest Income,Premium,Branch,54112.75,2614.95,1291.57
+RP-00130,2026-02-09,Mumbai West,Fixed Deposit,Processing Fees,Retail,ATM,224953.32,1412.02,240.63
+RP-00131,2025-12-27,Delhi Central,Fixed Deposit,Processing Fees,Retail,Mobile Banking,72579.83,435.68,213.88
+RP-00132,2025-12-20,Nagpur Central,Savings,Commissions,Retail,Branch,65102.12,950.91,238.3
+RP-00133,2025-02-27,Pune City,Current,Service Charges,Corporate,Internet Banking,213696.31,977.37,334.36
+RP-00134,2025-12-23,Nagpur Central,Savings,Commissions,SME,Branch,101358.88,1242.14,277.33
+RP-00135,2026-05-23,Pune City,Savings,Commissions,Corporate,Mobile Banking,125090.1,1369.07,583.74
+RP-00136,2025-07-13,Nashik Main,Fixed Deposit,Interest Income,Premium,Mobile Banking,99896.25,7259.11,3736.08
+RP-00137,2026-01-20,Mumbai West,Fixed Deposit,Processing Fees,Retail,Branch,131412.39,1281.57,419.49
+RP-00138,2025-01-20,Delhi Central,Fixed Deposit,Interest Income,Corporate,ATM,141665.09,11665.57,2703.01
+RP-00139,2025-08-10,Delhi Central,Savings,Interest Income,Corporate,Internet Banking,19026.31,1277.41,336.28
+RP-00140,2025-10-06,Delhi Central,Current,Investment Income,SME,ATM,173961.06,7452.0,4166.09
+RP-00141,2026-09-19,Aurangabad,Current,Service Charges,Premium,Mobile Banking,42842.4,172.73,49.02
+RP-00142,2025-05-17,Aurangabad,Recurring Deposit,Investment Income,Corporate,Internet Banking,28970.86,995.9,535.15
+RP-00143,2025-06-26,Nashik Main,Fixed Deposit,Interest Income,Retail,ATM,93934.26,7667.59,2419.89
+RP-00144,2025-09-18,Delhi Central,Recurring Deposit,Processing Fees,Corporate,Branch,106020.09,780.7,190.78
+RP-00145,2026-09-26,Nagpur Central,Savings,Processing Fees,SME,ATM,54749.29,406.08,208.59
+RP-00146,2026-06-29,Aurangabad,Current,Interest Income,Retail,Branch,200060.9,11228.11,4314.65
+RP-00147,2025-01-23,Nagpur Central,Fixed Deposit,Interest Income,Premium,ATM,31544.39,2077.23,344.07
+RP-00148,2025-05-30,Mumbai West,Savings,Processing Fees,Retail,Internet Banking,69849.47,576.34,363.08
+RP-00149,2026-06-09,Pune City,Fixed Deposit,Interest Income,Retail,Internet Banking,60045.45,4341.34,971.93
+RP-00150,2025-02-07,Nashik Main,Current,Investment Income,Retail,Branch,94883.09,3159.35,1032.17
+RP-00151,2026-06-30,Aurangabad,Recurring Deposit,Interest Income,Premium,Internet Banking,125120.76,6526.5,2234.66
+RP-00152,2025-06-29,Nagpur Central,Savings,Interest Income,Corporate,Internet Banking,41910.47,3423.72,1351.39
+RP-00153,2026-08-09,Nashik Main,Recurring Deposit,Service Charges,Premium,ATM,182707.22,652.05,353.88
+RP-00154,2025-07-07,Pune City,Current,Interest Income,SME,ATM,104146.31,8773.69,1342.77
+RP-00155,2025-10-05,Nagpur Central,Current,Investment Income,Retail,Mobile Banking,19768.51,550.16,339.03
+RP-00156,2026-02-27,Mumbai West,Current,Service Charges,SME,Mobile Banking,18679.79,77.86,36.83
+RP-00157,2025-03-22,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,97687.47,6512.43,4072.38
+RP-00158,2025-12-22,Pune City,Recurring Deposit,Service Charges,Corporate,Mobile Banking,81811.88,402.53,224.89
+RP-00159,2025-11-19,Mumbai West,Recurring Deposit,Service Charges,SME,Branch,90408.44,270.21,165.89
+RP-00160,2026-05-16,Delhi Central,Recurring Deposit,Service Charges,Premium,Branch,96395.51,496.23,223.55
+RP-00161,2026-09-28,Mumbai West,Recurring Deposit,Commissions,SME,ATM,119578.2,1466.51,481.97
+RP-00162,2026-02-28,Delhi Central,Fixed Deposit,Service Charges,SME,Mobile Banking,220908.12,936.89,348.02
+RP-00163,2025-09-19,Delhi Central,Current,Processing Fees,Premium,Mobile Banking,38390.33,309.31,148.16
+RP-00164,2025-09-17,Mumbai West,Fixed Deposit,Interest Income,Corporate,Internet Banking,36454.64,1599.96,581.53
+RP-00165,2025-09-24,Nashik Main,Savings,Service Charges,Retail,Internet Banking,38974.96,155.58,80.26
+RP-00166,2026-06-04,Aurangabad,Fixed Deposit,Investment Income,SME,Mobile Banking,126194.44,3685.76,722.13
+RP-00167,2025-07-24,Mumbai West,Current,Processing Fees,SME,ATM,284419.42,2024.8,1144.0
+RP-00168,2025-04-17,Mumbai West,Fixed Deposit,Service Charges,Corporate,Branch,68415.96,302.23,76.19
+RP-00169,2025-08-02,Pune City,Savings,Interest Income,Corporate,Mobile Banking,11772.89,764.0,475.19
+RP-00170,2025-01-15,Nagpur Central,Savings,Service Charges,Corporate,Branch,23193.01,66.36,15.11
+RP-00171,2025-03-09,Nagpur Central,Savings,Investment Income,Premium,Internet Banking,48626.25,1193.26,256.05
+RP-00172,2025-02-27,Mumbai West,Current,Interest Income,Corporate,Branch,61447.01,3115.21,1731.86
+RP-00173,2026-05-08,Aurangabad,Current,Interest Income,SME,ATM,69763.74,3553.44,1987.62
+RP-00174,2026-04-06,Pune City,Savings,Processing Fees,Retail,Internet Banking,102006.72,877.92,455.97
+RP-00175,2026-03-21,Pune City,Savings,Processing Fees,Corporate,Branch,75736.51,469.25,295.75
+RP-00176,2025-10-22,Pune City,Current,Processing Fees,SME,Internet Banking,240852.18,2441.67,696.53
+RP-00177,2026-04-03,Nashik Main,Savings,Interest Income,SME,Mobile Banking,55569.25,2878.16,1621.34
+RP-00178,2025-04-13,Pune City,Fixed Deposit,Interest Income,Premium,Internet Banking,47430.93,2200.63,717.45
+RP-00179,2026-07-29,Pune City,Savings,Processing Fees,Premium,Branch,148307.66,1498.53,627.43
+RP-00180,2025-11-16,Nagpur Central,Current,Processing Fees,SME,Internet Banking,26761.09,183.42,68.38
+RP-00181,2026-08-22,Pune City,Savings,Service Charges,Corporate,Branch,137480.58,521.21,79.71
+RP-00182,2025-04-08,Pune City,Current,Service Charges,Premium,Branch,107707.04,569.26,248.9
+RP-00183,2025-11-14,Aurangabad,Current,Service Charges,Retail,Internet Banking,87087.96,456.71,239.2
+RP-00184,2026-03-21,Delhi Central,Fixed Deposit,Commissions,SME,Internet Banking,380801.95,5257.09,1247.38
+RP-00185,2025-11-13,Mumbai West,Current,Service Charges,Corporate,Mobile Banking,58169.92,162.47,100.05
+RP-00186,2025-10-12,Nagpur Central,Current,Processing Fees,SME,Branch,568782.53,4847.57,2012.71
+RP-00187,2025-04-17,Nagpur Central,Savings,Processing Fees,Premium,Mobile Banking,81502.03,875.24,209.29
+RP-00188,2025-09-01,Pune City,Current,Interest Income,SME,ATM,33340.76,2845.12,1345.67
+RP-00189,2025-06-02,Mumbai West,Savings,Interest Income,Retail,Internet Banking,104760.46,4931.4,1212.93
+RP-00190,2025-07-12,Nashik Main,Fixed Deposit,Processing Fees,SME,Branch,39544.88,293.32,53.32
+RP-00191,2026-03-13,Pune City,Current,Commissions,SME,ATM,52104.55,544.52,268.26
+RP-00192,2026-02-07,Mumbai West,Fixed Deposit,Service Charges,Premium,Mobile Banking,138341.19,409.94,84.18
+RP-00193,2026-01-23,Pune City,Current,Interest Income,Retail,Internet Banking,158299.61,11692.54,2374.86
+RP-00194,2025-08-19,Nashik Main,Savings,Processing Fees,Retail,Branch,58171.89,391.7,203.67
+RP-00195,2026-09-05,Aurangabad,Savings,Interest Income,Retail,Mobile Banking,228500.66,13239.65,2351.38
+RP-00196,2025-02-25,Nagpur Central,Savings,Service Charges,Corporate,ATM,264046.79,753.33,418.01
+RP-00197,2025-08-07,Mumbai West,Current,Commissions,Premium,Mobile Banking,334655.36,4010.15,2197.86
+RP-00198,2025-03-17,Nashik Main,Fixed Deposit,Processing Fees,Corporate,Branch,154817.36,942.18,207.94
+RP-00199,2025-08-05,Aurangabad,Fixed Deposit,Processing Fees,Premium,Branch,314555.06,2396.82,980.75
+RP-00200,2026-09-06,Nashik Main,Current,Interest Income,Premium,ATM,19956.72,973.33,193.02
+RP-00201,2025-08-22,Nashik Main,Savings,Interest Income,Corporate,ATM,75340.98,6452.97,3008.93
+RP-00202,2026-08-03,Aurangabad,Fixed Deposit,Commissions,Corporate,Branch,47242.33,426.02,77.31
+RP-00203,2025-11-12,Mumbai West,Savings,Service Charges,Retail,ATM,109244.3,443.67,276.07
+RP-00204,2026-03-23,Nashik Main,Savings,Processing Fees,Premium,ATM,60734.56,382.82,97.18
+RP-00205,2025-10-19,Pune City,Fixed Deposit,Interest Income,Premium,Mobile Banking,85713.52,3919.2,1926.08
+RP-00206,2025-06-19,Mumbai West,Savings,Interest Income,Premium,Internet Banking,488868.42,25154.75,5386.78
+RP-00207,2026-05-03,Nagpur Central,Savings,Interest Income,Premium,Mobile Banking,85454.4,3823.42,974.2
+RP-00208,2026-09-11,Mumbai West,Savings,Interest Income,SME,Branch,140325.99,6818.8,2560.29
+RP-00209,2025-06-18,Nagpur Central,Fixed Deposit,Interest Income,Retail,Internet Banking,81029.7,5242.91,2288.78
+RP-00210,2026-05-12,Pune City,Savings,Investment Income,Premium,Branch,105277.64,4076.3,2647.28
+RP-00211,2025-06-16,Mumbai West,Fixed Deposit,Processing Fees,SME,Mobile Banking,99221.91,564.48,91.99
+RP-00212,2026-04-03,Nashik Main,Current,Interest Income,Premium,Mobile Banking,144505.88,9005.08,1352.18
+RP-00213,2026-05-19,Delhi Central,Savings,Interest Income,Corporate,Branch,265803.18,18259.81,5937.79
+RP-00214,2025-10-14,Nagpur Central,Savings,Interest Income,SME,ATM,400426.26,21185.46,7056.41
+RP-00215,2026-04-16,Delhi Central,Fixed Deposit,Commissions,SME,Internet Banking,128434.85,1403.21,830.59
+RP-00216,2025-06-23,Pune City,Savings,Interest Income,Corporate,ATM,162936.34,7416.62,4496.63
+RP-00217,2025-02-20,Aurangabad,Fixed Deposit,Service Charges,SME,Internet Banking,37114.58,119.37,70.46
+RP-00218,2025-03-03,Aurangabad,Current,Commissions,SME,Branch,91610.83,1073.75,237.93
+RP-00219,2025-10-13,Delhi Central,Savings,Interest Income,Retail,Mobile Banking,219530.41,19168.32,6824.93
+RP-00220,2026-07-30,Nagpur Central,Current,Processing Fees,Corporate,Mobile Banking,206091.05,2221.47,1161.7
+RP-00221,2025-03-23,Delhi Central,Current,Investment Income,Retail,ATM,118168.67,5524.47,1692.18
+RP-00222,2025-10-18,Nagpur Central,Current,Interest Income,Retail,Branch,209700.35,12896.66,6211.28
+RP-00223,2026-03-26,Delhi Central,Fixed Deposit,Interest Income,Retail,Internet Banking,149814.28,6879.62,1847.67
+RP-00224,2025-05-10,Nashik Main,Recurring Deposit,Investment Income,Corporate,Branch,273829.33,8400.41,2618.49
+RP-00225,2026-04-06,Mumbai West,Fixed Deposit,Commissions,Retail,ATM,126241.91,1236.77,717.59
+RP-00226,2025-07-15,Mumbai West,Current,Processing Fees,SME,Internet Banking,72959.26,385.16,106.02
+RP-00227,2026-05-31,Nagpur Central,Current,Processing Fees,Retail,Mobile Banking,131329.55,752.95,475.99
+RP-00228,2026-01-05,Aurangabad,Fixed Deposit,Interest Income,Corporate,Mobile Banking,8176.3,514.05,155.82
+RP-00229,2025-12-15,Aurangabad,Savings,Commissions,Retail,Mobile Banking,136687.54,1456.15,235.55
+RP-00230,2025-04-23,Delhi Central,Fixed Deposit,Processing Fees,Retail,Branch,4441.95,50.0,13.87
+RP-00231,2025-10-23,Aurangabad,Fixed Deposit,Interest Income,SME,Internet Banking,22812.32,1707.1,402.2
+RP-00232,2026-07-01,Delhi Central,Savings,Service Charges,Corporate,ATM,144929.59,521.74,210.48
+RP-00233,2025-01-13,Delhi Central,Recurring Deposit,Investment Income,Retail,Branch,148138.06,6461.9,1333.46
+RP-00234,2026-04-29,Mumbai West,Fixed Deposit,Commissions,SME,Internet Banking,36751.54,361.05,167.18
+RP-00235,2025-11-11,Aurangabad,Current,Interest Income,Premium,Internet Banking,53890.7,3597.04,2113.08
+RP-00236,2026-04-05,Pune City,Recurring Deposit,Interest Income,Corporate,ATM,316462.44,16021.97,5307.43
+RP-00237,2026-02-28,Aurangabad,Savings,Investment Income,Premium,ATM,65419.42,2282.15,534.58
+RP-00238,2025-10-03,Nashik Main,Savings,Investment Income,SME,Branch,664295.44,17594.15,6158.17
+RP-00239,2025-07-16,Mumbai West,Savings,Processing Fees,Premium,Branch,98554.81,601.66,326.69
+RP-00240,2026-02-05,Nashik Main,Current,Service Charges,Retail,ATM,139641.09,602.44,268.54
+RP-00241,2025-03-31,Pune City,Savings,Processing Fees,Corporate,Branch,390172.11,2605.26,522.54
+RP-00242,2026-01-08,Nashik Main,Recurring Deposit,Interest Income,SME,Internet Banking,110345.66,5527.51,2313.78
+RP-00243,2025-03-02,Mumbai West,Savings,Interest Income,Retail,ATM,42108.61,3560.47,1367.37
+RP-00244,2026-02-19,Pune City,Savings,Interest Income,Premium,Internet Banking,89925.04,3975.28,1246.47
+RP-00245,2026-02-06,Delhi Central,Fixed Deposit,Interest Income,Corporate,Branch,95772.5,6509.11,1334.89
+RP-00246,2025-02-23,Nagpur Central,Savings,Commissions,Retail,Branch,30945.09,383.89,245.9
+RP-00247,2026-04-29,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,79422.96,4261.26,1014.27
+RP-00248,2025-09-23,Pune City,Savings,Interest Income,Corporate,ATM,52529.84,3301.56,813.41
+RP-00249,2026-05-18,Pune City,Recurring Deposit,Processing Fees,Corporate,Mobile Banking,216577.58,1232.61,274.62
+RP-00250,2025-01-27,Nagpur Central,Fixed Deposit,Interest Income,Retail,Internet Banking,101663.14,7631.63,3320.49
+RP-00251,2025-04-25,Nagpur Central,Savings,Interest Income,Premium,ATM,77623.35,4062.59,1510.61
+RP-00252,2025-11-12,Nagpur Central,Savings,Processing Fees,Corporate,ATM,90196.45,566.7,155.72
+RP-00253,2025-05-01,Aurangabad,Savings,Interest Income,SME,Internet Banking,119330.68,6751.37,2462.3
+RP-00254,2025-07-30,Delhi Central,Recurring Deposit,Service Charges,Retail,Internet Banking,166756.85,854.9,416.13
+RP-00255,2026-02-26,Nashik Main,Fixed Deposit,Investment Income,SME,ATM,42202.92,1783.64,518.77
+RP-00256,2025-04-03,Nagpur Central,Current,Interest Income,SME,ATM,40727.16,3475.4,2111.73
+RP-00257,2026-03-09,Delhi Central,Savings,Investment Income,Retail,Mobile Banking,252452.23,9775.73,2963.74
+RP-00258,2025-03-07,Nashik Main,Recurring Deposit,Investment Income,SME,Internet Banking,69530.0,2711.08,675.3
+RP-00259,2025-04-22,Nashik Main,Savings,Commissions,Retail,Mobile Banking,29604.58,350.29,219.73
+RP-00260,2026-01-10,Delhi Central,Fixed Deposit,Service Charges,Retail,ATM,143952.81,739.13,410.42
+RP-00261,2026-05-22,Mumbai West,Fixed Deposit,Service Charges,Retail,Branch,146365.81,589.92,189.7
+RP-00262,2025-04-19,Mumbai West,Savings,Service Charges,SME,Branch,26873.39,96.59,55.12
+RP-00263,2025-07-11,Aurangabad,Current,Service Charges,SME,Mobile Banking,119977.49,527.07,215.79
+RP-00264,2026-08-14,Nashik Main,Savings,Interest Income,SME,Branch,184470.65,12377.86,4002.71
+RP-00265,2026-09-24,Aurangabad,Savings,Investment Income,Corporate,Internet Banking,135703.61,3499.59,1994.09
+RP-00266,2026-01-06,Aurangabad,Recurring Deposit,Processing Fees,Corporate,Internet Banking,168920.63,1249.89,657.54
+RP-00267,2025-10-13,Delhi Central,Fixed Deposit,Commissions,Retail,ATM,29922.66,312.15,93.31
+RP-00268,2025-08-10,Pune City,Fixed Deposit,Interest Income,Premium,Internet Banking,130794.69,10565.72,4789.85
+RP-00269,2026-01-26,Nagpur Central,Current,Interest Income,Corporate,Internet Banking,76326.33,4540.45,1519.67
+RP-00270,2026-01-13,Mumbai West,Savings,Processing Fees,SME,Internet Banking,65488.4,641.83,96.61
+RP-00271,2025-07-08,Nashik Main,Fixed Deposit,Processing Fees,Retail,Branch,206896.15,1588.42,1002.15
+RP-00272,2025-01-15,Aurangabad,Current,Interest Income,Premium,Internet Banking,347105.25,26565.45,11285.39
+RP-00273,2025-04-07,Pune City,Savings,Interest Income,Corporate,Branch,453710.47,21962.0,9865.69
+RP-00274,2026-09-04,Aurangabad,Current,Interest Income,SME,Internet Banking,301820.18,25449.96,11451.1
+RP-00275,2025-09-24,Aurangabad,Fixed Deposit,Processing Fees,Retail,ATM,89924.52,709.61,301.81
+RP-00276,2025-11-04,Aurangabad,Fixed Deposit,Interest Income,Retail,ATM,133227.32,7203.71,2125.27
+RP-00277,2025-10-26,Aurangabad,Savings,Investment Income,SME,Internet Banking,189434.66,5430.43,3452.6
+RP-00278,2026-05-15,Delhi Central,Recurring Deposit,Interest Income,Retail,Mobile Banking,109425.72,5943.02,2738.75
+RP-00279,2025-02-11,Nashik Main,Savings,Interest Income,Retail,ATM,110321.0,6501.87,3156.4
+RP-00280,2025-02-22,Mumbai West,Savings,Interest Income,SME,ATM,198826.96,14891.57,5620.02
+RP-00281,2025-06-25,Mumbai West,Savings,Processing Fees,Retail,Mobile Banking,93864.71,987.25,290.18
+RP-00282,2025-11-07,Aurangabad,Fixed Deposit,Processing Fees,SME,Branch,53109.23,475.15,86.56
+RP-00283,2026-03-05,Pune City,Savings,Service Charges,Premium,Internet Banking,69403.87,286.78,93.24
+RP-00284,2025-11-10,Nashik Main,Current,Investment Income,Premium,Internet Banking,169197.82,5708.84,1358.98
+RP-00285,2025-10-09,Nashik Main,Savings,Interest Income,Retail,ATM,98967.25,7910.73,3805.41
+RP-00286,2026-08-22,Nashik Main,Fixed Deposit,Service Charges,Corporate,ATM,131818.13,656.33,386.91
+RP-00287,2025-04-13,Mumbai West,Fixed Deposit,Interest Income,Premium,Branch,174480.34,9698.18,2922.81
+RP-00288,2025-12-31,Aurangabad,Savings,Interest Income,Corporate,Mobile Banking,71781.69,6146.71,1945.07
+RP-00289,2025-12-12,Nagpur Central,Recurring Deposit,Processing Fees,SME,ATM,187739.56,1391.65,675.2
+RP-00290,2025-10-30,Aurangabad,Savings,Interest Income,SME,Mobile Banking,136218.6,10714.08,2406.76
+RP-00291,2026-05-31,Aurangabad,Savings,Processing Fees,Retail,Mobile Banking,34558.5,366.81,225.49
+RP-00292,2025-06-20,Delhi Central,Current,Service Charges,SME,Mobile Banking,336367.33,1537.28,510.26
+RP-00293,2026-09-01,Delhi Central,Fixed Deposit,Service Charges,Premium,Mobile Banking,64496.55,196.87,39.49
+RP-00294,2025-07-31,Mumbai West,Savings,Processing Fees,Corporate,Internet Banking,24177.29,205.08,48.67
+RP-00295,2025-12-14,Nagpur Central,Current,Processing Fees,SME,Mobile Banking,40607.69,238.17,146.8
+RP-00296,2025-11-29,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,41444.55,3239.14,886.1
+RP-00297,2026-06-27,Nagpur Central,Current,Interest Income,Premium,Mobile Banking,103192.07,5680.71,2733.18
+RP-00298,2025-10-08,Pune City,Fixed Deposit,Interest Income,Retail,Branch,78215.81,5778.76,1318.04
+RP-00299,2025-07-01,Aurangabad,Recurring Deposit,Service Charges,Corporate,ATM,74138.69,381.68,94.3
+RP-00300,2025-01-14,Nashik Main,Current,Investment Income,SME,ATM,167166.68,4544.38,2679.46
+RP-00301,2025-08-21,Nashik Main,Fixed Deposit,Interest Income,SME,Mobile Banking,131780.65,7923.32,1774.95
+RP-00302,2026-06-12,Aurangabad,Current,Processing Fees,Retail,Branch,129138.49,1139.5,181.61
+RP-00303,2025-01-07,Nagpur Central,Savings,Service Charges,SME,Internet Banking,139853.98,527.95,211.51
+RP-00304,2026-07-26,Aurangabad,Savings,Commissions,Corporate,Internet Banking,166660.56,1544.69,898.03
+RP-00305,2025-12-13,Nashik Main,Recurring Deposit,Processing Fees,SME,Internet Banking,16452.61,88.23,27.62
+RP-00306,2025-03-31,Mumbai West,Savings,Processing Fees,Retail,Internet Banking,72419.25,541.48,115.92
+RP-00307,2025-07-12,Mumbai West,Fixed Deposit,Service Charges,SME,Internet Banking,15472.53,68.35,43.82
+RP-00308,2025-12-20,Nashik Main,Savings,Commissions,Retail,Branch,101788.35,1284.72,627.42
+RP-00309,2025-07-21,Nashik Main,Fixed Deposit,Interest Income,SME,Branch,98327.79,4853.36,2792.36
+RP-00310,2025-03-11,Mumbai West,Savings,Investment Income,Premium,Branch,240073.99,8112.58,4267.78
+RP-00311,2026-03-01,Pune City,Recurring Deposit,Interest Income,Premium,Branch,270895.72,15999.35,7985.62
+RP-00312,2026-03-05,Pune City,Fixed Deposit,Commissions,Premium,ATM,117284.61,1184.96,405.59
+RP-00313,2025-03-17,Mumbai West,Savings,Interest Income,Retail,Internet Banking,64517.58,4866.68,1519.23
+RP-00314,2025-06-29,Pune City,Fixed Deposit,Interest Income,SME,Internet Banking,149102.15,8400.29,4271.37
+RP-00315,2025-06-05,Nashik Main,Fixed Deposit,Interest Income,Retail,Internet Banking,63023.94,4211.67,2141.03
+RP-00316,2026-02-25,Delhi Central,Savings,Interest Income,SME,Branch,98598.98,8307.62,5194.71
+RP-00317,2026-04-11,Nagpur Central,Savings,Interest Income,Corporate,Branch,228254.35,15244.44,6621.11
+RP-00318,2026-04-09,Pune City,Fixed Deposit,Interest Income,Premium,ATM,61444.79,4321.08,1284.7
+RP-00319,2026-08-22,Nagpur Central,Fixed Deposit,Processing Fees,SME,Mobile Banking,195795.66,1098.45,433.63
+RP-00320,2026-05-06,Delhi Central,Savings,Interest Income,Retail,Internet Banking,175569.66,8840.83,4038.99
+RP-00321,2025-07-24,Aurangabad,Recurring Deposit,Service Charges,SME,ATM,43845.48,126.39,45.93
+RP-00322,2025-03-10,Pune City,Savings,Commissions,SME,Branch,225891.49,3213.18,1753.0
+RP-00323,2026-01-28,Mumbai West,Savings,Service Charges,Corporate,ATM,178756.78,883.16,390.63
+RP-00324,2026-08-08,Aurangabad,Current,Interest Income,Retail,Internet Banking,107649.62,5461.47,844.99
+RP-00325,2026-09-15,Delhi Central,Savings,Interest Income,Corporate,Mobile Banking,51638.62,2696.92,1172.95
+RP-00326,2025-05-27,Nashik Main,Savings,Investment Income,SME,Mobile Banking,47556.55,1458.49,680.83
+RP-00327,2025-05-31,Pune City,Current,Interest Income,Corporate,Branch,62504.06,4321.78,2626.05
+RP-00328,2025-01-24,Aurangabad,Savings,Interest Income,Premium,Branch,156561.67,11044.13,3941.22
+RP-00329,2025-04-01,Aurangabad,Savings,Investment Income,Retail,Branch,43814.43,1733.98,758.15
+RP-00330,2025-12-20,Nashik Main,Fixed Deposit,Investment Income,Premium,ATM,143183.95,6432.86,2492.72
+RP-00331,2025-12-15,Nagpur Central,Current,Interest Income,Retail,Branch,34355.17,1912.7,795.36
+RP-00332,2025-08-25,Aurangabad,Fixed Deposit,Service Charges,Premium,Mobile Banking,82995.5,368.88,67.74
+RP-00333,2025-07-17,Nagpur Central,Current,Processing Fees,SME,Branch,108358.51,903.11,540.64
+RP-00334,2026-06-14,Delhi Central,Current,Service Charges,Corporate,Mobile Banking,788873.0,2726.62,1650.17
+RP-00335,2025-10-21,Delhi Central,Savings,Interest Income,Premium,Branch,30616.11,2557.59,1084.49
+RP-00336,2026-05-31,Nashik Main,Fixed Deposit,Interest Income,Corporate,Mobile Banking,344969.88,16073.7,6884.01
+RP-00337,2026-09-07,Nashik Main,Savings,Processing Fees,SME,Internet Banking,112124.6,1030.11,184.16
+RP-00338,2025-07-22,Nagpur Central,Savings,Interest Income,Premium,ATM,140013.78,10552.59,4737.85
+RP-00339,2025-05-10,Delhi Central,Fixed Deposit,Service Charges,SME,Mobile Banking,109162.81,563.6,205.47
+RP-00340,2026-08-31,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,144064.7,9486.0,4785.89
+RP-00341,2026-02-10,Pune City,Fixed Deposit,Commissions,Corporate,Internet Banking,86627.07,909.73,157.89
+RP-00342,2025-07-05,Aurangabad,Savings,Commissions,SME,ATM,339742.3,5012.23,2533.4
+RP-00343,2026-02-01,Delhi Central,Savings,Processing Fees,Retail,ATM,66969.97,637.32,187.02
+RP-00344,2025-11-25,Mumbai West,Current,Service Charges,SME,Branch,258434.97,1033.97,492.02
+RP-00345,2026-08-01,Nashik Main,Fixed Deposit,Interest Income,Premium,Internet Banking,57084.5,4406.21,2042.56
+RP-00346,2025-06-13,Nashik Main,Current,Processing Fees,Corporate,ATM,93787.41,628.39,165.53
+RP-00347,2026-09-25,Pune City,Savings,Interest Income,Corporate,Mobile Banking,39689.1,2741.43,1014.95
+RP-00348,2026-08-21,Nashik Main,Savings,Commissions,SME,Internet Banking,145331.14,2189.78,1243.4
+RP-00349,2025-04-26,Delhi Central,Current,Commissions,Corporate,Mobile Banking,337174.9,3530.58,1598.63
+RP-00350,2025-04-16,Mumbai West,Fixed Deposit,Investment Income,SME,Mobile Banking,92433.73,3197.93,589.6
+RP-00351,2025-12-07,Aurangabad,Savings,Commissions,Retail,Branch,83503.78,1318.42,489.73
+RP-00352,2025-01-29,Aurangabad,Savings,Investment Income,Retail,Branch,38275.89,1619.31,495.32
+RP-00353,2025-07-10,Delhi Central,Savings,Interest Income,SME,Internet Banking,81234.98,6710.84,3159.62
+RP-00354,2025-10-05,Aurangabad,Savings,Investment Income,Corporate,ATM,25492.13,820.55,375.22
+RP-00355,2026-09-11,Delhi Central,Current,Processing Fees,SME,Internet Banking,45435.71,489.82,76.02
+RP-00356,2026-09-26,Aurangabad,Savings,Interest Income,Retail,Branch,119702.9,5888.39,2672.43
+RP-00357,2025-04-07,Delhi Central,Fixed Deposit,Processing Fees,SME,Branch,302900.98,2455.05,1270.3
+RP-00358,2026-07-23,Aurangabad,Fixed Deposit,Interest Income,SME,Internet Banking,1074997.86,68861.07,36796.95
+RP-00359,2025-02-28,Delhi Central,Recurring Deposit,Interest Income,Corporate,Branch,59958.18,4711.43,845.65
+RP-00360,2026-04-23,Delhi Central,Recurring Deposit,Interest Income,SME,Internet Banking,334370.57,27950.74,8436.35
+RP-00361,2026-06-24,Delhi Central,Savings,Interest Income,SME,ATM,121441.7,9170.89,3307.36
+RP-00362,2026-07-23,Nashik Main,Savings,Processing Fees,Retail,Branch,86806.74,756.1,181.38
+RP-00363,2025-05-23,Aurangabad,Savings,Commissions,Corporate,Internet Banking,142586.67,1624.12,585.28
+RP-00364,2026-07-25,Delhi Central,Fixed Deposit,Service Charges,Premium,ATM,104050.23,419.21,77.79
+RP-00365,2025-03-15,Mumbai West,Savings,Processing Fees,Corporate,Mobile Banking,108427.43,873.07,180.38
+RP-00366,2025-11-28,Nagpur Central,Savings,Interest Income,SME,ATM,69767.03,3012.31,1459.01
+RP-00367,2025-10-27,Delhi Central,Savings,Processing Fees,SME,ATM,30079.73,241.15,67.83
+RP-00368,2025-07-21,Nashik Main,Savings,Interest Income,SME,Mobile Banking,26580.11,2158.22,1091.42
+RP-00369,2025-01-15,Mumbai West,Fixed Deposit,Commissions,Retail,Mobile Banking,172001.44,2366.38,411.88
+RP-00370,2026-05-08,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,78026.59,6121.56,2640.54
+RP-00371,2025-08-03,Nagpur Central,Current,Service Charges,Premium,Internet Banking,59475.78,219.67,75.94
+RP-00372,2026-02-27,Mumbai West,Recurring Deposit,Service Charges,Premium,Mobile Banking,99432.05,405.79,222.57
+RP-00373,2025-09-19,Pune City,Savings,Processing Fees,Premium,Branch,194015.32,1045.26,566.51
+RP-00374,2025-08-27,Pune City,Savings,Commissions,Corporate,Internet Banking,115071.55,1267.76,428.23
+RP-00375,2026-07-20,Delhi Central,Savings,Interest Income,Premium,Branch,56520.2,3608.02,1664.58
+RP-00376,2025-03-02,Nashik Main,Fixed Deposit,Commissions,SME,Branch,279945.16,2783.71,734.27
+RP-00377,2026-04-15,Nagpur Central,Current,Service Charges,SME,Branch,377870.82,1015.52,447.03
+RP-00378,2026-04-22,Mumbai West,Savings,Commissions,Retail,Mobile Banking,150297.68,2043.96,389.65
+RP-00379,2025-08-31,Pune City,Recurring Deposit,Service Charges,Retail,Branch,225847.21,862.34,316.74
+RP-00380,2025-06-17,Delhi Central,Savings,Commissions,Corporate,Mobile Banking,283698.12,3203.43,773.19
+RP-00381,2025-01-04,Pune City,Savings,Investment Income,Retail,Branch,257966.35,7448.69,4407.32
+RP-00382,2026-08-21,Mumbai West,Fixed Deposit,Interest Income,Premium,Mobile Banking,166372.46,11100.58,4134.42
+RP-00383,2026-08-28,Mumbai West,Recurring Deposit,Commissions,Premium,ATM,164159.7,1884.46,839.31
+RP-00384,2025-06-03,Pune City,Fixed Deposit,Service Charges,SME,Mobile Banking,153539.25,602.97,199.1
+RP-00385,2025-01-21,Aurangabad,Recurring Deposit,Processing Fees,Corporate,Internet Banking,38842.22,328.33,96.65
+RP-00386,2025-03-20,Nashik Main,Savings,Investment Income,Retail,Branch,179084.79,4101.93,1031.47
+RP-00387,2025-02-13,Mumbai West,Fixed Deposit,Interest Income,SME,Branch,31180.81,2605.16,1578.56
+RP-00388,2026-06-15,Mumbai West,Fixed Deposit,Processing Fees,Retail,ATM,50241.19,281.25,154.61
+RP-00389,2026-07-24,Aurangabad,Current,Interest Income,Retail,Internet Banking,298949.61,18764.19,4064.9
+RP-00390,2025-04-08,Nagpur Central,Savings,Interest Income,Retail,Branch,201629.5,10421.31,5454.12
+RP-00391,2026-04-22,Delhi Central,Recurring Deposit,Commissions,Premium,Internet Banking,349510.38,4263.95,1531.89
+RP-00392,2025-04-25,Nashik Main,Savings,Interest Income,Corporate,Branch,78360.62,4309.87,679.66
+RP-00393,2025-08-23,Pune City,Current,Interest Income,Premium,Branch,37070.93,3016.84,1249.53
+RP-00394,2026-01-18,Nashik Main,Recurring Deposit,Interest Income,Premium,Mobile Banking,80469.09,4851.03,1043.08
+RP-00395,2026-04-05,Delhi Central,Recurring Deposit,Processing Fees,Premium,Internet Banking,107659.27,944.93,240.93
+RP-00396,2026-07-12,Pune City,Recurring Deposit,Commissions,Premium,Internet Banking,105571.15,1044.16,520.01
+RP-00397,2025-01-29,Nashik Main,Recurring Deposit,Commissions,Retail,ATM,258752.79,2060.45,573.98
+RP-00398,2025-05-06,Nashik Main,Savings,Interest Income,Premium,Branch,72614.52,4403.27,2624.11
+RP-00399,2025-06-28,Aurangabad,Recurring Deposit,Processing Fees,Corporate,Branch,133149.7,1092.4,522.81
+RP-00400,2025-07-17,Nashik Main,Current,Processing Fees,Retail,Internet Banking,42602.44,331.17,187.49
+RP-00401,2026-09-29,Aurangabad,Fixed Deposit,Processing Fees,Retail,ATM,144750.91,1532.52,701.27
+RP-00402,2026-05-11,Aurangabad,Savings,Interest Income,Premium,Internet Banking,98976.95,7364.99,4304.28
+RP-00403,2025-07-24,Delhi Central,Fixed Deposit,Interest Income,Premium,Internet Banking,52190.65,4569.45,1511.77
+RP-00404,2026-09-13,Mumbai West,Current,Processing Fees,SME,Branch,80784.88,553.57,235.03
+RP-00405,2025-11-15,Aurangabad,Fixed Deposit,Processing Fees,Retail,ATM,84410.8,811.92,331.22
+RP-00406,2025-11-16,Pune City,Savings,Processing Fees,SME,ATM,78461.88,652.11,392.5
+RP-00407,2025-10-04,Delhi Central,Savings,Processing Fees,Retail,Internet Banking,444915.68,3837.78,892.12
+RP-00408,2025-04-02,Delhi Central,Current,Commissions,Corporate,Mobile Banking,90791.5,1460.03,641.0
+RP-00409,2026-08-20,Pune City,Savings,Service Charges,SME,Internet Banking,80232.85,355.52,187.44
+RP-00410,2025-01-09,Nashik Main,Fixed Deposit,Interest Income,Retail,Internet Banking,16600.14,1380.24,462.41
+RP-00411,2025-04-22,Aurangabad,Savings,Commissions,Premium,ATM,46162.53,641.49,374.5
+RP-00412,2025-05-27,Nagpur Central,Current,Commissions,Premium,Branch,78935.6,700.16,235.61
+RP-00413,2025-06-28,Aurangabad,Savings,Interest Income,Premium,Internet Banking,55106.63,4081.96,966.01
+RP-00414,2025-03-26,Aurangabad,Savings,Processing Fees,Premium,Internet Banking,319480.48,2527.78,1117.34
+RP-00415,2025-01-12,Delhi Central,Fixed Deposit,Interest Income,Retail,Mobile Banking,85802.45,7212.15,2598.42
+RP-00416,2026-03-09,Pune City,Savings,Service Charges,Premium,ATM,295131.89,1434.09,226.0
+RP-00417,2026-09-11,Aurangabad,Savings,Interest Income,Premium,Branch,104031.49,4888.25,903.93
+RP-00418,2025-03-19,Aurangabad,Savings,Service Charges,Premium,Branch,101889.45,303.12,75.06
+RP-00419,2025-07-09,Nagpur Central,Savings,Interest Income,SME,ATM,91539.24,4157.47,2222.85
+RP-00420,2025-11-20,Aurangabad,Fixed Deposit,Processing Fees,SME,Branch,99034.82,788.53,469.98
+RP-00421,2026-08-15,Nashik Main,Savings,Investment Income,Premium,Mobile Banking,425481.08,10521.68,4448.78
+RP-00422,2026-03-19,Delhi Central,Savings,Interest Income,Retail,Mobile Banking,13743.63,1033.21,209.52
+RP-00423,2026-05-04,Nagpur Central,Fixed Deposit,Commissions,Corporate,Internet Banking,18010.07,224.04,93.47
+RP-00424,2026-01-06,Delhi Central,Current,Investment Income,Premium,Branch,62212.1,2689.38,1553.93
+RP-00425,2025-09-24,Nashik Main,Current,Commissions,Premium,Mobile Banking,99942.34,1014.44,532.32
+RP-00426,2025-05-08,Pune City,Savings,Interest Income,Corporate,ATM,177475.66,11690.48,3455.11
+RP-00427,2026-07-06,Mumbai West,Recurring Deposit,Commissions,Premium,Mobile Banking,147579.77,1296.76,274.84
+RP-00428,2026-05-29,Aurangabad,Current,Interest Income,Premium,Internet Banking,71210.17,5874.82,3526.9
+RP-00429,2025-01-17,Delhi Central,Savings,Interest Income,Premium,ATM,234729.05,11786.39,6801.27
+RP-00430,2026-04-02,Pune City,Recurring Deposit,Commissions,Retail,Internet Banking,236964.61,2052.08,362.93
+RP-00431,2025-02-23,Delhi Central,Fixed Deposit,Service Charges,Retail,ATM,115433.42,366.4,205.86
+RP-00432,2026-04-17,Nashik Main,Fixed Deposit,Processing Fees,SME,ATM,223744.25,2173.65,431.7
+RP-00433,2026-06-11,Pune City,Recurring Deposit,Interest Income,SME,Internet Banking,124461.1,5857.71,1064.0
+RP-00434,2025-03-25,Nashik Main,Savings,Commissions,SME,ATM,61251.24,793.89,420.21
+RP-00435,2025-10-04,Aurangabad,Fixed Deposit,Service Charges,Retail,Internet Banking,178642.93,837.71,350.29
+RP-00436,2025-03-20,Nagpur Central,Fixed Deposit,Processing Fees,Corporate,ATM,108447.47,1020.06,364.44
+RP-00437,2025-12-28,Nagpur Central,Savings,Commissions,Retail,Internet Banking,98828.26,928.64,558.98
+RP-00438,2026-08-15,Nagpur Central,Savings,Interest Income,Premium,Mobile Banking,345245.33,15554.65,8860.73
+RP-00439,2025-02-21,Nashik Main,Savings,Interest Income,Corporate,Internet Banking,12292.67,770.39,137.75
+RP-00440,2025-09-11,Nagpur Central,Recurring Deposit,Service Charges,Premium,Mobile Banking,29583.39,93.69,42.91
+RP-00441,2026-09-13,Delhi Central,Savings,Investment Income,Retail,Mobile Banking,35989.77,1435.35,769.54
+RP-00442,2025-07-12,Nagpur Central,Savings,Interest Income,SME,Mobile Banking,72491.78,4239.28,1802.74
+RP-00443,2025-03-26,Nagpur Central,Fixed Deposit,Interest Income,Premium,Mobile Banking,79505.63,4984.65,3197.67
+RP-00444,2025-11-08,Pune City,Fixed Deposit,Interest Income,SME,Mobile Banking,27413.02,1299.75,640.81
+RP-00445,2025-11-21,Aurangabad,Savings,Commissions,Corporate,Internet Banking,42728.25,536.98,108.51
+RP-00446,2026-02-27,Delhi Central,Fixed Deposit,Interest Income,Retail,Mobile Banking,47490.48,2407.36,599.79
+RP-00447,2025-07-20,Pune City,Current,Processing Fees,Premium,Mobile Banking,797159.83,7176.29,4041.13
+RP-00448,2026-09-02,Nashik Main,Fixed Deposit,Investment Income,SME,Branch,456562.4,11182.87,7250.73
+RP-00449,2025-11-29,Aurangabad,Savings,Interest Income,Premium,Mobile Banking,69564.73,6028.01,1200.6
+RP-00450,2025-07-02,Aurangabad,Savings,Processing Fees,SME,Mobile Banking,72471.9,654.66,131.04
+RP-00451,2026-09-05,Nagpur Central,Fixed Deposit,Processing Fees,Retail,ATM,37167.0,231.09,122.87
+RP-00452,2026-08-14,Delhi Central,Savings,Commissions,Corporate,Mobile Banking,19498.43,154.4,28.13
+RP-00453,2025-11-15,Delhi Central,Current,Interest Income,SME,Branch,89379.97,5136.49,946.55
+RP-00454,2025-01-16,Aurangabad,Savings,Interest Income,SME,Mobile Banking,42269.7,2079.8,1236.25
+RP-00455,2026-01-16,Nashik Main,Fixed Deposit,Interest Income,Premium,Internet Banking,91846.78,4793.27,2637.38
+RP-00456,2025-12-21,Mumbai West,Recurring Deposit,Service Charges,SME,Branch,25332.03,127.77,75.48
+RP-00457,2025-04-05,Delhi Central,Fixed Deposit,Commissions,SME,Branch,51653.94,664.63,315.87
+RP-00458,2026-02-09,Delhi Central,Recurring Deposit,Interest Income,Corporate,Mobile Banking,112008.83,5631.67,1752.96
+RP-00459,2026-06-21,Nashik Main,Recurring Deposit,Interest Income,Retail,Mobile Banking,134763.7,9107.06,5492.98
+RP-00460,2025-03-09,Aurangabad,Current,Commissions,Premium,Mobile Banking,140765.57,1400.41,419.23
+RP-00461,2026-04-07,Mumbai West,Savings,Interest Income,Retail,Branch,32131.25,2784.72,801.32
+RP-00462,2025-03-31,Aurangabad,Recurring Deposit,Interest Income,Retail,Internet Banking,204123.99,8928.48,5296.37
+RP-00463,2026-04-23,Nagpur Central,Recurring Deposit,Processing Fees,Retail,Branch,50002.09,465.07,228.07
+RP-00464,2025-09-25,Delhi Central,Recurring Deposit,Interest Income,SME,Internet Banking,169046.52,13087.81,7824.37
+RP-00465,2025-01-05,Nashik Main,Fixed Deposit,Interest Income,Corporate,Internet Banking,97827.12,4432.15,1010.31
+RP-00466,2026-09-09,Nashik Main,Savings,Processing Fees,Corporate,Branch,30640.28,188.82,118.23
+RP-00467,2025-04-16,Pune City,Recurring Deposit,Interest Income,Premium,Mobile Banking,75450.49,4507.11,2056.91
+RP-00468,2026-01-16,Nashik Main,Recurring Deposit,Processing Fees,Premium,Branch,134666.84,1354.97,655.83
+RP-00469,2025-04-26,Nagpur Central,Fixed Deposit,Service Charges,SME,Internet Banking,166212.2,682.07,414.04
+RP-00470,2026-08-19,Delhi Central,Fixed Deposit,Processing Fees,Premium,Mobile Banking,87567.07,776.7,264.37
+RP-00471,2026-04-17,Aurangabad,Current,Interest Income,Retail,Mobile Banking,362946.99,28265.25,14409.27
+RP-00472,2026-05-29,Mumbai West,Recurring Deposit,Commissions,Retail,Branch,232439.24,3429.93,1612.65
+RP-00473,2025-10-03,Delhi Central,Savings,Interest Income,SME,Mobile Banking,79367.48,5073.24,2759.22
+RP-00474,2025-10-26,Aurangabad,Fixed Deposit,Service Charges,Corporate,Mobile Banking,186764.46,751.66,449.84
+RP-00475,2026-02-09,Nagpur Central,Savings,Interest Income,Retail,Branch,510795.43,38268.42,18752.69
+RP-00476,2026-05-16,Nagpur Central,Savings,Commissions,Premium,ATM,522516.54,5231.48,961.65
+RP-00477,2026-06-25,Pune City,Savings,Interest Income,SME,Mobile Banking,34759.22,2819.99,681.23
+RP-00478,2025-01-12,Nagpur Central,Current,Interest Income,SME,Branch,44911.4,1939.98,1216.35
+RP-00479,2026-02-28,Nashik Main,Savings,Processing Fees,Corporate,Internet Banking,348774.54,2196.0,1392.98
+RP-00480,2025-03-11,Nashik Main,Recurring Deposit,Interest Income,SME,Mobile Banking,40153.35,3158.43,2001.52
+RP-00481,2025-07-03,Nashik Main,Current,Interest Income,SME,Mobile Banking,32075.25,1851.76,311.84
+RP-00482,2026-06-14,Nagpur Central,Recurring Deposit,Service Charges,Premium,Internet Banking,65299.2,197.17,67.28
+RP-00483,2025-06-09,Delhi Central,Savings,Commissions,SME,Branch,141095.56,1321.89,700.38
+RP-00484,2026-05-24,Delhi Central,Savings,Interest Income,Retail,Internet Banking,90487.12,6008.29,3163.02
+RP-00485,2025-10-23,Nashik Main,Fixed Deposit,Commissions,Corporate,Branch,56784.63,846.54,163.34
+RP-00486,2025-05-29,Nagpur Central,Fixed Deposit,Commissions,Corporate,Branch,55654.57,467.13,212.43
+RP-00487,2025-08-02,Mumbai West,Current,Commissions,Retail,Branch,53879.94,434.06,96.12
+RP-00488,2025-12-05,Aurangabad,Fixed Deposit,Service Charges,Premium,Branch,46742.86,182.41,72.35
+RP-00489,2026-05-04,Aurangabad,Fixed Deposit,Service Charges,SME,Mobile Banking,686518.15,3622.98,977.64
+RP-00490,2026-01-22,Pune City,Current,Processing Fees,Retail,ATM,127119.7,859.64,151.8
+RP-00491,2026-08-19,Aurangabad,Recurring Deposit,Service Charges,Retail,ATM,209765.43,1108.75,210.67
+RP-00492,2026-07-08,Delhi Central,Fixed Deposit,Investment Income,Corporate,Branch,65139.35,2898.58,1754.94
+RP-00493,2026-04-26,Nashik Main,Fixed Deposit,Interest Income,Retail,ATM,84283.11,4646.75,2427.1
+RP-00494,2026-01-20,Mumbai West,Savings,Interest Income,SME,Internet Banking,53824.24,4274.78,2632.89
+RP-00495,2025-07-04,Nashik Main,Savings,Interest Income,Corporate,Internet Banking,10363.53,761.27,293.09
+RP-00496,2025-09-21,Nagpur Central,Savings,Investment Income,Premium,ATM,30598.07,1079.8,385.1
+RP-00497,2025-03-17,Nashik Main,Fixed Deposit,Interest Income,SME,Mobile Banking,21183.42,1302.63,428.83
+RP-00498,2025-08-27,Nagpur Central,Fixed Deposit,Service Charges,Premium,Mobile Banking,14584.05,71.22,32.63
+RP-00499,2026-08-15,Nagpur Central,Savings,Commissions,SME,Internet Banking,35737.11,516.83,168.37
+RP-00500,2025-09-29,Nashik Main,Fixed Deposit,Investment Income,Premium,Internet Banking,304434.83,12571.62,6576.67
+RP-00501,2025-03-14,Nashik Main,Savings,Interest Income,SME,Internet Banking,95056.74,8333.69,4589.02
+RP-00502,2026-02-20,Delhi Central,Savings,Commissions,Retail,Branch,295664.07,3494.6,2054.55
+RP-00503,2026-09-07,Nashik Main,Recurring Deposit,Commissions,Corporate,ATM,139991.25,2040.81,553.88
+RP-00504,2026-07-08,Delhi Central,Current,Interest Income,Premium,Mobile Banking,191985.48,15645.43,6469.56
+RP-00505,2025-06-24,Aurangabad,Savings,Service Charges,Premium,ATM,45900.79,146.54,38.35
+RP-00506,2025-10-17,Mumbai West,Current,Interest Income,Premium,Mobile Banking,154100.2,6805.68,1148.65
+RP-00507,2025-12-05,Delhi Central,Savings,Service Charges,Retail,Branch,183396.75,684.67,345.02
+RP-00508,2025-06-08,Mumbai West,Fixed Deposit,Processing Fees,Corporate,ATM,60466.8,604.53,256.62
+RP-00509,2025-06-21,Nashik Main,Recurring Deposit,Interest Income,Corporate,Internet Banking,158833.11,8800.02,4505.29
+RP-00510,2025-05-31,Nagpur Central,Current,Interest Income,Corporate,Branch,159733.1,11836.3,2294.01
+RP-00511,2026-09-27,Pune City,Current,Interest Income,Retail,Branch,61875.54,2634.93,1706.81
+RP-00512,2026-04-21,Nashik Main,Savings,Interest Income,Retail,Branch,38011.61,2220.6,1437.12
+RP-00513,2026-06-21,Pune City,Current,Service Charges,Corporate,Branch,36079.89,155.99,59.67
+RP-00514,2026-06-05,Nashik Main,Savings,Interest Income,Premium,ATM,106247.84,5116.25,2982.93
+RP-00515,2026-09-04,Nagpur Central,Savings,Interest Income,Retail,Branch,130347.39,10824.78,2942.0
+RP-00516,2025-03-09,Pune City,Fixed Deposit,Service Charges,Retail,Branch,50329.82,152.88,79.31
+RP-00517,2026-07-17,Nashik Main,Current,Service Charges,SME,ATM,100971.9,519.74,306.45
+RP-00518,2025-02-12,Nashik Main,Current,Processing Fees,SME,ATM,160324.71,1027.97,572.92
+RP-00519,2025-10-31,Delhi Central,Savings,Investment Income,Premium,Branch,166952.08,7865.08,4372.1
+RP-00520,2026-01-15,Delhi Central,Fixed Deposit,Interest Income,Premium,Internet Banking,369201.6,25757.74,9826.92
+RP-00521,2025-08-17,Aurangabad,Savings,Commissions,Corporate,Internet Banking,292270.12,2486.78,1392.58
+RP-00522,2025-04-04,Nagpur Central,Current,Interest Income,Premium,Internet Banking,42146.3,1905.86,944.07
+RP-00523,2025-05-03,Nashik Main,Fixed Deposit,Service Charges,Retail,Mobile Banking,412936.16,1160.26,250.88
+RP-00524,2026-06-11,Pune City,Current,Investment Income,Premium,ATM,62860.29,2338.55,484.3
+RP-00525,2025-07-23,Pune City,Recurring Deposit,Commissions,SME,ATM,239939.45,3503.23,1877.59
+RP-00526,2025-07-17,Pune City,Savings,Processing Fees,SME,Internet Banking,104588.47,779.87,360.87
+RP-00527,2026-08-13,Mumbai West,Fixed Deposit,Service Charges,Retail,ATM,69541.09,267.42,109.56
+RP-00528,2025-04-02,Nagpur Central,Recurring Deposit,Interest Income,Retail,Branch,21236.1,1466.62,885.3
+RP-00529,2026-08-07,Nashik Main,Current,Service Charges,Retail,Internet Banking,85320.51,349.18,167.53
+RP-00530,2026-08-11,Nagpur Central,Fixed Deposit,Service Charges,SME,ATM,26226.46,118.72,41.32
+RP-00531,2026-01-17,Nashik Main,Savings,Investment Income,Retail,Internet Banking,224628.76,7706.73,2751.04
+RP-00532,2025-04-16,Nashik Main,Fixed Deposit,Processing Fees,Retail,ATM,358352.98,3295.99,1491.84
+RP-00533,2025-04-10,Pune City,Recurring Deposit,Interest Income,Corporate,Mobile Banking,50142.57,4393.88,2329.36
+RP-00534,2025-07-01,Nagpur Central,Fixed Deposit,Processing Fees,Premium,ATM,127602.49,913.85,394.94
+RP-00535,2026-01-04,Aurangabad,Recurring Deposit,Interest Income,Retail,ATM,53285.38,2280.92,922.36
+RP-00536,2025-04-09,Aurangabad,Current,Interest Income,Corporate,Internet Banking,57860.37,2775.33,1424.99
+RP-00537,2025-10-18,Pune City,Current,Interest Income,Premium,Internet Banking,190674.01,12858.08,6462.89
+RP-00538,2025-03-15,Delhi Central,Savings,Service Charges,SME,Internet Banking,95534.48,340.48,192.43
+RP-00539,2025-12-11,Pune City,Fixed Deposit,Interest Income,Retail,Mobile Banking,433090.0,36820.97,6674.75
+RP-00540,2025-01-14,Delhi Central,Recurring Deposit,Interest Income,Retail,Internet Banking,65519.45,4638.7,2446.8
+RP-00541,2026-03-29,Nagpur Central,Fixed Deposit,Interest Income,Premium,ATM,230829.79,15217.72,6191.79
+RP-00542,2025-02-05,Nashik Main,Savings,Commissions,SME,Branch,107237.51,1555.32,291.38
+RP-00543,2025-05-05,Nagpur Central,Current,Service Charges,Retail,Branch,194154.85,645.38,315.92
+RP-00544,2025-04-22,Pune City,Fixed Deposit,Interest Income,Premium,Mobile Banking,67502.24,5369.67,2729.25
+RP-00545,2026-06-15,Mumbai West,Recurring Deposit,Interest Income,Premium,Mobile Banking,94643.74,4011.88,1652.15
+RP-00546,2025-02-04,Nagpur Central,Savings,Processing Fees,Corporate,Internet Banking,89484.97,775.85,424.31
+RP-00547,2025-10-01,Mumbai West,Savings,Interest Income,Retail,Mobile Banking,48501.57,4112.03,1234.12
+RP-00548,2026-01-13,Pune City,Current,Processing Fees,Retail,Internet Banking,173298.24,1665.75,418.02
+RP-00549,2025-11-26,Nagpur Central,Savings,Interest Income,Retail,Branch,171564.0,13912.19,4526.57
+RP-00550,2026-03-11,Delhi Central,Recurring Deposit,Investment Income,Retail,Mobile Banking,163492.35,5309.48,1885.0
+RP-00551,2026-05-28,Delhi Central,Current,Interest Income,Corporate,Internet Banking,364550.66,29073.96,14477.87
+RP-00552,2025-09-09,Delhi Central,Current,Service Charges,SME,Mobile Banking,338386.18,1401.71,802.84
+RP-00553,2026-06-13,Nagpur Central,Savings,Interest Income,Premium,Internet Banking,71775.4,5052.53,2579.11
+RP-00554,2025-07-22,Mumbai West,Current,Investment Income,Retail,Internet Banking,135549.81,3279.41,777.2
+RP-00555,2026-09-21,Pune City,Recurring Deposit,Investment Income,Corporate,Mobile Banking,58101.07,1608.7,535.87
+RP-00556,2025-11-18,Pune City,Current,Service Charges,Premium,Mobile Banking,100695.06,417.15,95.61
+RP-00557,2026-04-15,Mumbai West,Savings,Processing Fees,Retail,ATM,59291.01,327.84,161.74
+RP-00558,2026-07-13,Nashik Main,Savings,Interest Income,Corporate,ATM,391233.47,29728.2,8148.08
+RP-00559,2026-05-21,Mumbai West,Recurring Deposit,Commissions,Corporate,Branch,134476.32,1997.84,824.5
+RP-00560,2026-06-28,Pune City,Recurring Deposit,Service Charges,Retail,Internet Banking,82016.46,424.6,231.8
+RP-00561,2025-12-09,Delhi Central,Savings,Interest Income,SME,Mobile Banking,272277.16,12764.48,6196.77
+RP-00562,2025-01-28,Delhi Central,Fixed Deposit,Processing Fees,Premium,Branch,15599.23,163.21,48.83
+RP-00563,2025-11-11,Pune City,Savings,Processing Fees,Premium,Internet Banking,17818.86,99.41,31.46
+RP-00564,2025-04-26,Pune City,Current,Commissions,SME,Branch,194164.86,2287.66,1090.49
+RP-00565,2026-07-22,Nashik Main,Savings,Service Charges,Retail,Mobile Banking,103922.24,514.7,218.61
+RP-00566,2025-06-01,Mumbai West,Fixed Deposit,Service Charges,Retail,Internet Banking,122134.64,341.59,67.7
+RP-00567,2025-05-26,Delhi Central,Recurring Deposit,Service Charges,Premium,ATM,31970.32,84.75,49.75
+RP-00568,2025-06-09,Mumbai West,Savings,Interest Income,Corporate,Mobile Banking,96785.39,4199.05,1706.1
+RP-00569,2026-02-14,Nagpur Central,Current,Interest Income,SME,ATM,541979.25,35506.58,13729.7
+RP-00570,2025-12-31,Nagpur Central,Savings,Interest Income,Retail,ATM,198902.43,15748.63,3924.87
+RP-00571,2026-08-29,Nagpur Central,Savings,Commissions,Premium,Mobile Banking,114033.84,1011.52,342.4
+RP-00572,2025-09-23,Mumbai West,Savings,Interest Income,SME,Branch,67968.81,3257.05,1030.57
+RP-00573,2025-06-30,Pune City,Savings,Interest Income,Corporate,Internet Banking,70587.83,4808.36,1372.15
+RP-00574,2025-02-01,Delhi Central,Recurring Deposit,Interest Income,Premium,Branch,16158.18,854.94,370.79
+RP-00575,2025-01-05,Delhi Central,Savings,Interest Income,Corporate,ATM,122883.79,9274.62,3534.91
+RP-00576,2025-08-27,Nagpur Central,Fixed Deposit,Processing Fees,Premium,Mobile Banking,202533.51,2130.24,1266.64
+RP-00577,2026-08-14,Delhi Central,Savings,Interest Income,Corporate,ATM,25867.01,1994.46,1237.91
+RP-00578,2025-12-01,Nashik Main,Current,Interest Income,SME,Internet Banking,56263.18,4622.67,1200.68
+RP-00579,2026-07-25,Pune City,Current,Service Charges,Premium,Mobile Banking,36906.95,149.65,29.94
+RP-00580,2025-03-06,Mumbai West,Recurring Deposit,Interest Income,Corporate,ATM,43453.71,3481.53,1889.32
+RP-00581,2025-03-01,Mumbai West,Savings,Interest Income,Premium,ATM,103306.89,5224.45,3382.47
+RP-00582,2026-06-16,Pune City,Savings,Interest Income,Retail,ATM,16785.29,761.38,442.97
+RP-00583,2025-03-10,Delhi Central,Fixed Deposit,Commissions,Corporate,Branch,166396.68,2214.74,358.45
+RP-00584,2025-02-03,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Mobile Banking,187358.06,8358.76,2303.94
+RP-00585,2025-09-15,Nagpur Central,Fixed Deposit,Service Charges,Retail,ATM,79742.88,406.6,69.8
+RP-00586,2026-08-14,Pune City,Savings,Investment Income,SME,ATM,11984.84,475.72,266.59
+RP-00587,2026-03-16,Nagpur Central,Savings,Service Charges,Premium,Mobile Banking,42321.23,222.87,98.22
+RP-00588,2025-03-05,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Branch,281522.22,15914.97,6475.15
+RP-00589,2026-06-19,Mumbai West,Fixed Deposit,Service Charges,Premium,Mobile Banking,9308.7,50.0,21.36
+RP-00590,2026-06-23,Mumbai West,Fixed Deposit,Processing Fees,Retail,Internet Banking,73467.99,687.18,189.82
+RP-00591,2026-05-26,Nagpur Central,Savings,Interest Income,Retail,Internet Banking,36206.7,1929.69,869.94
+RP-00592,2026-07-30,Aurangabad,Savings,Processing Fees,Premium,ATM,195611.29,1610.73,266.31
+RP-00593,2025-06-03,Delhi Central,Recurring Deposit,Interest Income,SME,Branch,55611.94,4018.28,1900.67
+RP-00594,2026-09-17,Aurangabad,Fixed Deposit,Interest Income,Premium,Mobile Banking,139157.4,12076.89,6246.37
+RP-00595,2025-07-24,Nashik Main,Savings,Interest Income,Premium,Mobile Banking,159634.38,12153.6,5912.89
+RP-00596,2026-05-27,Delhi Central,Recurring Deposit,Interest Income,SME,ATM,470142.9,22390.53,7076.72
+RP-00597,2026-01-05,Mumbai West,Current,Interest Income,Premium,Branch,83075.02,5306.64,2988.34
+RP-00598,2026-05-13,Mumbai West,Savings,Processing Fees,Premium,Branch,135894.99,1154.72,586.33
+RP-00599,2026-02-05,Nagpur Central,Savings,Investment Income,Retail,Mobile Banking,27936.88,735.92,157.6
+RP-00600,2026-02-14,Aurangabad,Fixed Deposit,Interest Income,Retail,Branch,271536.41,16809.31,4161.52
+RP-00601,2026-01-29,Nagpur Central,Savings,Service Charges,Retail,Internet Banking,51718.33,175.59,82.28
+RP-00602,2026-05-12,Nashik Main,Current,Processing Fees,Corporate,Internet Banking,61289.2,359.49,105.94
+RP-00603,2026-04-17,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,96866.53,6349.4,1331.57
+RP-00604,2025-03-27,Pune City,Savings,Interest Income,SME,ATM,26148.53,1301.84,296.15
+RP-00605,2026-06-12,Nashik Main,Recurring Deposit,Interest Income,SME,Mobile Banking,119904.94,8287.76,1929.46
+RP-00606,2025-12-09,Pune City,Savings,Interest Income,Retail,Mobile Banking,224660.65,11226.56,4365.96
+RP-00607,2025-07-26,Mumbai West,Current,Interest Income,SME,Mobile Banking,126626.08,9518.93,4318.67
+RP-00608,2025-11-25,Nashik Main,Fixed Deposit,Interest Income,Corporate,ATM,25576.7,1307.83,311.53
+RP-00609,2026-09-09,Pune City,Fixed Deposit,Processing Fees,Premium,Internet Banking,88855.09,908.03,459.69
+RP-00610,2026-07-02,Aurangabad,Current,Interest Income,SME,Branch,185484.12,8057.9,2340.87
+RP-00611,2026-06-16,Mumbai West,Fixed Deposit,Interest Income,Corporate,Internet Banking,20004.44,1320.31,403.72
+RP-00612,2025-10-23,Mumbai West,Recurring Deposit,Interest Income,Corporate,Internet Banking,39594.63,2249.56,588.82
+RP-00613,2026-05-16,Aurangabad,Fixed Deposit,Processing Fees,SME,Branch,207951.9,1343.46,728.96
+RP-00614,2025-09-03,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,124191.64,7911.99,4983.82
+RP-00615,2026-03-14,Mumbai West,Savings,Processing Fees,Premium,Internet Banking,140108.98,1389.22,550.48
+RP-00616,2026-02-13,Delhi Central,Current,Interest Income,Retail,Branch,479534.24,40230.58,6880.05
+RP-00617,2025-06-09,Mumbai West,Current,Interest Income,Corporate,Branch,147012.05,8239.7,2309.46
+RP-00618,2025-06-20,Nagpur Central,Savings,Investment Income,Retail,Internet Banking,172681.62,4581.07,1049.18
+RP-00619,2025-02-09,Pune City,Fixed Deposit,Interest Income,Premium,Internet Banking,988687.61,74167.78,42378.07
+RP-00620,2025-03-31,Delhi Central,Savings,Interest Income,Corporate,Internet Banking,82311.5,5657.35,1088.63
+RP-00621,2025-10-04,Aurangabad,Savings,Interest Income,Retail,Mobile Banking,50101.17,2575.01,1630.6
+RP-00622,2025-11-01,Aurangabad,Savings,Investment Income,Corporate,Internet Banking,142006.33,5875.83,2610.38
+RP-00623,2025-04-16,Pune City,Savings,Processing Fees,SME,ATM,143364.04,1162.11,475.15
+RP-00624,2025-09-23,Delhi Central,Savings,Processing Fees,Retail,Branch,63088.38,558.9,320.63
+RP-00625,2026-01-21,Mumbai West,Fixed Deposit,Investment Income,Premium,Internet Banking,41046.57,1295.18,212.12
+RP-00626,2025-05-29,Aurangabad,Current,Interest Income,SME,Branch,703179.7,43758.13,23567.09
+RP-00627,2025-08-04,Delhi Central,Savings,Investment Income,Retail,Branch,130328.95,3540.83,737.56
+RP-00628,2025-08-23,Pune City,Savings,Interest Income,Corporate,ATM,52974.05,4061.6,2316.69
+RP-00629,2025-11-19,Delhi Central,Fixed Deposit,Service Charges,SME,Branch,215031.7,653.62,270.98
+RP-00630,2025-08-22,Nashik Main,Savings,Interest Income,Corporate,Internet Banking,89969.56,6987.28,1261.66
+RP-00631,2026-04-16,Aurangabad,Current,Interest Income,Retail,Internet Banking,79622.4,6255.08,3544.27
+RP-00632,2025-07-28,Aurangabad,Current,Investment Income,Premium,ATM,159202.45,6533.94,1069.33
+RP-00633,2025-10-04,Pune City,Current,Interest Income,SME,Internet Banking,32922.12,1420.05,311.26
+RP-00634,2025-08-31,Aurangabad,Recurring Deposit,Investment Income,SME,Internet Banking,133216.8,3922.14,2152.91
+RP-00635,2025-04-27,Pune City,Fixed Deposit,Interest Income,Premium,ATM,501827.44,31895.83,12198.1
+RP-00636,2026-03-14,Pune City,Recurring Deposit,Service Charges,Corporate,ATM,146715.56,626.11,369.84
+RP-00637,2025-05-31,Nagpur Central,Recurring Deposit,Investment Income,Retail,Internet Banking,71698.11,3245.84,1518.13
+RP-00638,2025-07-09,Pune City,Savings,Interest Income,Corporate,Branch,64148.79,3806.59,1757.75
+RP-00639,2026-05-21,Delhi Central,Savings,Investment Income,Corporate,Branch,69648.12,3077.62,911.34
+RP-00640,2026-08-29,Pune City,Savings,Processing Fees,SME,Mobile Banking,79549.26,486.46,105.48
+RP-00641,2026-03-04,Mumbai West,Savings,Service Charges,Retail,Internet Banking,71601.01,260.6,164.33
+RP-00642,2026-08-08,Mumbai West,Current,Interest Income,Retail,Internet Banking,215101.38,9599.72,1942.97
+RP-00643,2026-06-29,Aurangabad,Savings,Processing Fees,Premium,ATM,22624.13,211.72,87.76
+RP-00644,2025-11-03,Nashik Main,Savings,Service Charges,Retail,Branch,205397.01,620.67,177.69
+RP-00645,2026-05-07,Nashik Main,Savings,Processing Fees,Corporate,Branch,71486.68,474.62,133.88
+RP-00646,2025-07-29,Delhi Central,Fixed Deposit,Interest Income,Premium,Branch,135999.38,10543.1,4715.85
+RP-00647,2025-10-21,Mumbai West,Fixed Deposit,Interest Income,SME,Internet Banking,37875.52,2521.74,1384.35
+RP-00648,2025-12-08,Aurangabad,Recurring Deposit,Commissions,Retail,Internet Banking,305387.4,2417.87,1302.24
+RP-00649,2026-09-05,Delhi Central,Savings,Interest Income,Corporate,Branch,284585.7,12052.69,7043.6
+RP-00650,2026-06-26,Aurangabad,Savings,Service Charges,Corporate,ATM,223161.71,899.31,266.6
+RP-00651,2025-11-09,Nagpur Central,Recurring Deposit,Investment Income,Retail,Mobile Banking,27240.45,823.24,315.2
+RP-00652,2026-02-21,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,199736.23,10077.53,1558.66
+RP-00653,2025-05-10,Nashik Main,Current,Interest Income,Retail,ATM,139264.02,9771.95,5114.92
+RP-00654,2026-05-29,Mumbai West,Current,Service Charges,SME,Branch,25223.2,81.71,24.61
+RP-00655,2025-12-19,Pune City,Savings,Interest Income,SME,ATM,96697.93,6691.05,2882.15
+RP-00656,2025-12-06,Mumbai West,Recurring Deposit,Processing Fees,Premium,ATM,134571.95,985.59,231.27
+RP-00657,2026-05-04,Nagpur Central,Fixed Deposit,Service Charges,Premium,ATM,158365.98,494.56,276.8
+RP-00658,2026-02-08,Pune City,Current,Processing Fees,Corporate,Branch,114768.48,685.56,382.98
+RP-00659,2025-02-16,Aurangabad,Current,Interest Income,Corporate,Mobile Banking,126442.98,6704.91,3947.36
+RP-00660,2025-07-03,Nagpur Central,Savings,Service Charges,Retail,Branch,345438.42,926.99,160.34
+RP-00661,2025-04-23,Delhi Central,Savings,Processing Fees,Retail,Mobile Banking,279883.53,1938.34,1252.61
+RP-00662,2026-04-14,Mumbai West,Fixed Deposit,Interest Income,Premium,ATM,8630.03,718.79,196.87
+RP-00663,2025-01-23,Aurangabad,Current,Processing Fees,SME,ATM,75370.95,742.83,226.35
+RP-00664,2025-05-10,Pune City,Savings,Commissions,Corporate,ATM,85823.37,937.61,257.53
+RP-00665,2026-01-17,Aurangabad,Savings,Service Charges,Corporate,Mobile Banking,22263.78,93.78,26.61
+RP-00666,2026-03-20,Nashik Main,Recurring Deposit,Processing Fees,SME,ATM,106943.46,895.89,381.94
+RP-00667,2025-11-18,Delhi Central,Savings,Interest Income,Corporate,ATM,285342.1,22815.26,6157.96
+RP-00668,2026-07-04,Nagpur Central,Current,Interest Income,Corporate,ATM,39199.42,2077.62,720.7
+RP-00669,2026-08-10,Aurangabad,Fixed Deposit,Interest Income,Retail,ATM,131392.04,7323.22,3499.06
+RP-00670,2025-03-26,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,45322.1,2537.19,1441.16
+RP-00671,2026-08-31,Mumbai West,Fixed Deposit,Investment Income,Retail,Branch,55763.5,1324.46,657.42
+RP-00672,2026-01-27,Nagpur Central,Fixed Deposit,Interest Income,SME,Mobile Banking,346550.76,19603.79,8766.06
+RP-00673,2026-02-10,Delhi Central,Savings,Commissions,Premium,ATM,62244.52,944.53,211.45
+RP-00674,2025-03-02,Nashik Main,Recurring Deposit,Interest Income,Premium,Mobile Banking,146221.9,12245.42,6833.65
+RP-00675,2026-02-01,Delhi Central,Recurring Deposit,Interest Income,Retail,Branch,20119.9,950.43,160.28
+RP-00676,2026-04-09,Nashik Main,Current,Interest Income,Corporate,ATM,480686.19,30327.29,8555.2
+RP-00677,2026-01-06,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Mobile Banking,164761.55,9820.02,1753.16
+RP-00678,2025-02-23,Mumbai West,Savings,Commissions,Corporate,ATM,84531.13,1006.82,487.01
+RP-00679,2025-11-30,Mumbai West,Current,Investment Income,Premium,Mobile Banking,161008.84,5851.16,1955.37
+RP-00680,2026-08-21,Nagpur Central,Savings,Commissions,Retail,Mobile Banking,29781.82,237.37,112.99
+RP-00681,2026-04-07,Delhi Central,Savings,Interest Income,Corporate,Mobile Banking,269723.09,21732.14,7030.68
+RP-00682,2025-03-29,Delhi Central,Recurring Deposit,Service Charges,SME,Mobile Banking,74952.73,399.22,150.85
+RP-00683,2026-09-05,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,82995.44,5974.0,2264.03
+RP-00684,2026-09-04,Nashik Main,Current,Investment Income,SME,Mobile Banking,64996.76,2530.39,437.23
+RP-00685,2025-04-19,Aurangabad,Savings,Processing Fees,Retail,ATM,60261.36,491.53,179.47
+RP-00686,2026-05-26,Aurangabad,Savings,Interest Income,Corporate,Mobile Banking,178165.83,10237.31,4816.98
+RP-00687,2025-09-17,Nagpur Central,Savings,Interest Income,Corporate,Mobile Banking,122702.85,6015.94,2544.9
+RP-00688,2026-01-14,Nashik Main,Savings,Interest Income,Corporate,ATM,171782.76,11822.93,2218.48
+RP-00689,2025-10-12,Aurangabad,Fixed Deposit,Interest Income,Retail,Mobile Banking,97980.57,4340.03,2100.7
+RP-00690,2026-05-15,Aurangabad,Recurring Deposit,Investment Income,Premium,Branch,152698.37,6558.44,1996.6
+RP-00691,2026-09-28,Nashik Main,Current,Commissions,Retail,Branch,69146.21,783.82,123.23
+RP-00692,2026-05-23,Delhi Central,Recurring Deposit,Investment Income,SME,Mobile Banking,656890.14,21619.23,4924.81
+RP-00693,2026-08-18,Nashik Main,Fixed Deposit,Interest Income,SME,Internet Banking,26036.62,1487.64,593.24
+RP-00694,2026-08-27,Mumbai West,Fixed Deposit,Processing Fees,Corporate,ATM,288311.49,3064.28,935.22
+RP-00695,2025-02-27,Mumbai West,Savings,Interest Income,SME,Branch,315754.83,15853.65,7882.3
+RP-00696,2025-06-11,Aurangabad,Savings,Processing Fees,Premium,Internet Banking,47842.28,289.32,78.21
+RP-00697,2026-04-06,Delhi Central,Fixed Deposit,Interest Income,Premium,Mobile Banking,656634.33,32688.36,17533.97
+RP-00698,2026-01-12,Pune City,Current,Interest Income,Premium,Mobile Banking,230076.41,16614.51,4872.01
+RP-00699,2025-02-01,Pune City,Current,Processing Fees,Retail,Mobile Banking,225363.1,2423.69,1115.95
+RP-00700,2025-03-02,Nashik Main,Fixed Deposit,Interest Income,Premium,Mobile Banking,101095.29,5354.42,2942.83
+RP-00701,2025-11-29,Aurangabad,Savings,Processing Fees,Retail,Branch,82072.46,843.0,288.96
+RP-00702,2026-01-29,Mumbai West,Fixed Deposit,Service Charges,Premium,Branch,82619.62,279.26,48.43
+RP-00703,2025-04-18,Nashik Main,Savings,Interest Income,Premium,Internet Banking,137578.65,9868.44,4122.27
+RP-00704,2025-04-20,Nagpur Central,Recurring Deposit,Investment Income,Retail,Branch,324814.11,7711.81,4994.97
+RP-00705,2025-03-24,Pune City,Savings,Processing Fees,Retail,Mobile Banking,115164.53,918.51,582.79
+RP-00706,2025-12-27,Delhi Central,Savings,Commissions,Corporate,Branch,45491.14,604.96,157.6
+RP-00707,2025-01-06,Nashik Main,Fixed Deposit,Service Charges,Retail,Branch,198940.89,815.99,430.72
+RP-00708,2026-01-01,Delhi Central,Savings,Service Charges,Premium,Branch,215988.0,705.4,227.48
+RP-00709,2025-10-31,Pune City,Recurring Deposit,Service Charges,Corporate,Mobile Banking,172208.39,847.23,194.98
+RP-00710,2025-10-25,Pune City,Fixed Deposit,Commissions,Corporate,Branch,186032.02,2967.05,1432.96
+RP-00711,2026-03-10,Delhi Central,Savings,Processing Fees,Premium,Branch,78410.34,609.37,244.01
+RP-00712,2025-11-30,Delhi Central,Savings,Interest Income,Retail,Mobile Banking,44817.73,3190.32,1338.71
+RP-00713,2026-04-10,Delhi Central,Recurring Deposit,Interest Income,Corporate,Mobile Banking,47194.64,3691.27,2080.76
+RP-00714,2026-05-03,Pune City,Fixed Deposit,Processing Fees,Premium,Branch,24584.13,161.08,51.27
+RP-00715,2026-08-11,Aurangabad,Recurring Deposit,Interest Income,Retail,Branch,120741.4,9850.38,4763.13
+RP-00716,2026-05-25,Mumbai West,Savings,Interest Income,Retail,ATM,91956.28,5057.52,1684.64
+RP-00717,2025-11-27,Delhi Central,Recurring Deposit,Interest Income,Retail,Internet Banking,67914.88,5266.82,902.53
+RP-00718,2025-11-10,Delhi Central,Current,Processing Fees,SME,Branch,8004.22,50.0,16.95
+RP-00719,2025-05-31,Mumbai West,Fixed Deposit,Interest Income,Retail,Mobile Banking,34193.13,1893.33,1183.36
+RP-00720,2026-01-18,Pune City,Savings,Processing Fees,Retail,Mobile Banking,255944.15,2095.74,820.76
+RP-00721,2025-03-30,Delhi Central,Savings,Commissions,Premium,ATM,56109.92,685.07,139.83
+RP-00722,2026-08-18,Mumbai West,Recurring Deposit,Commissions,SME,ATM,134121.71,2004.26,989.93
+RP-00723,2026-06-24,Mumbai West,Recurring Deposit,Interest Income,SME,ATM,30270.15,2650.87,1674.53
+RP-00724,2025-03-18,Nashik Main,Savings,Processing Fees,SME,Branch,335339.81,1945.1,1174.79
+RP-00725,2026-05-17,Delhi Central,Recurring Deposit,Processing Fees,Premium,Mobile Banking,87341.11,586.91,255.88
+RP-00726,2025-03-16,Nagpur Central,Savings,Processing Fees,SME,Mobile Banking,126315.03,909.79,307.64
+RP-00727,2026-04-06,Delhi Central,Savings,Service Charges,SME,Internet Banking,712769.11,2809.0,1236.91
+RP-00728,2025-02-25,Mumbai West,Savings,Interest Income,Premium,ATM,358245.61,23186.69,12937.38
+RP-00729,2025-11-08,Nagpur Central,Savings,Investment Income,Retail,Mobile Banking,76070.76,3326.33,1931.33
+RP-00730,2026-02-24,Pune City,Savings,Interest Income,SME,Internet Banking,59620.98,4609.32,2578.56
+RP-00731,2026-04-10,Mumbai West,Savings,Commissions,Corporate,Mobile Banking,74853.39,595.71,225.02
+RP-00732,2025-09-25,Aurangabad,Savings,Processing Fees,Corporate,Branch,152270.45,1179.81,247.09
+RP-00733,2026-08-11,Nashik Main,Fixed Deposit,Interest Income,Premium,Mobile Banking,90269.91,6352.51,2760.72
+RP-00734,2026-05-10,Nagpur Central,Fixed Deposit,Service Charges,Premium,Internet Banking,70547.57,274.37,62.61
+RP-00735,2025-05-13,Mumbai West,Fixed Deposit,Interest Income,SME,Mobile Banking,343555.54,16557.44,2988.27
+RP-00736,2026-03-05,Pune City,Savings,Service Charges,Premium,Internet Banking,89583.07,332.62,132.82
+RP-00737,2026-04-12,Pune City,Fixed Deposit,Processing Fees,Retail,Internet Banking,697076.7,5231.75,2499.14
+RP-00738,2025-08-01,Aurangabad,Savings,Interest Income,Retail,Mobile Banking,106631.17,5415.91,3125.38
+RP-00739,2026-04-16,Aurangabad,Fixed Deposit,Interest Income,Premium,ATM,450233.06,34515.75,18687.44
+RP-00740,2026-07-28,Nagpur Central,Current,Service Charges,Retail,Branch,133749.18,468.11,270.86
+RP-00741,2026-06-06,Nashik Main,Savings,Interest Income,SME,ATM,223801.88,15453.28,8190.77
+RP-00742,2026-05-02,Mumbai West,Savings,Commissions,Corporate,Branch,53320.74,646.89,324.49
+RP-00743,2026-02-09,Mumbai West,Fixed Deposit,Service Charges,SME,Mobile Banking,47777.24,241.6,37.46
+RP-00744,2025-06-22,Aurangabad,Recurring Deposit,Service Charges,Premium,ATM,145910.7,429.22,198.75
+RP-00745,2026-05-23,Pune City,Fixed Deposit,Interest Income,SME,Internet Banking,228723.76,10852.71,2281.68
+RP-00746,2025-08-21,Aurangabad,Recurring Deposit,Service Charges,Corporate,Mobile Banking,102152.09,351.49,63.03
+RP-00747,2025-12-06,Mumbai West,Recurring Deposit,Investment Income,Retail,ATM,33076.08,1101.92,251.47
+RP-00748,2025-07-20,Nagpur Central,Savings,Interest Income,Retail,Branch,31063.24,1734.37,974.1
+RP-00749,2025-07-19,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,29346.66,2258.96,1179.01
+RP-00750,2025-04-11,Delhi Central,Savings,Interest Income,Corporate,Internet Banking,21971.93,1173.51,732.72
+RP-00751,2026-09-06,Nashik Main,Current,Interest Income,Retail,Branch,108343.56,4995.42,3194.51
+RP-00752,2025-04-05,Aurangabad,Savings,Service Charges,Corporate,ATM,256860.22,965.44,576.03
+RP-00753,2025-02-25,Nagpur Central,Recurring Deposit,Processing Fees,SME,ATM,97596.47,930.18,201.35
+RP-00754,2026-08-21,Mumbai West,Fixed Deposit,Processing Fees,Corporate,Branch,14452.86,144.0,84.84
+RP-00755,2025-12-21,Mumbai West,Savings,Interest Income,Premium,Branch,83939.67,6347.28,3613.63
+RP-00756,2025-10-07,Aurangabad,Savings,Interest Income,Premium,Branch,85958.58,5813.71,3404.18
+RP-00757,2026-04-16,Mumbai West,Current,Interest Income,Retail,Mobile Banking,586307.07,44090.72,9957.57
+RP-00758,2025-09-02,Aurangabad,Fixed Deposit,Commissions,Premium,Mobile Banking,28607.75,386.88,80.62
+RP-00759,2025-03-23,Pune City,Recurring Deposit,Processing Fees,Premium,Internet Banking,70821.93,461.22,282.23
+RP-00760,2026-04-11,Nashik Main,Savings,Interest Income,Corporate,Internet Banking,420826.02,28325.6,6710.71
+RP-00761,2025-04-23,Pune City,Current,Commissions,Retail,Branch,144709.21,2065.45,690.5
+RP-00762,2025-12-19,Nashik Main,Current,Interest Income,Corporate,Mobile Banking,159343.27,9031.42,3413.81
+RP-00763,2026-08-29,Nagpur Central,Savings,Interest Income,Corporate,ATM,108814.16,7835.25,1662.81
+RP-00764,2026-08-21,Aurangabad,Current,Interest Income,Corporate,ATM,130672.83,8383.62,1344.04
+RP-00765,2025-08-19,Nagpur Central,Savings,Investment Income,SME,Mobile Banking,191179.51,6706.08,4339.14
+RP-00766,2026-05-13,Delhi Central,Savings,Service Charges,Corporate,Branch,49609.45,141.49,83.24
+RP-00767,2026-01-26,Delhi Central,Current,Processing Fees,Corporate,Branch,208219.85,1859.57,1127.22
+RP-00768,2025-11-02,Nashik Main,Recurring Deposit,Interest Income,SME,Mobile Banking,30728.55,2508.64,733.23
+RP-00769,2025-03-31,Delhi Central,Savings,Interest Income,Premium,Mobile Banking,130497.95,6353.31,1652.18
+RP-00770,2025-08-29,Aurangabad,Savings,Service Charges,Corporate,Mobile Banking,114912.91,416.57,151.19
+RP-00771,2026-02-20,Nagpur Central,Fixed Deposit,Interest Income,SME,Branch,58463.09,2599.52,979.14
+RP-00772,2026-09-22,Aurangabad,Recurring Deposit,Investment Income,Corporate,Mobile Banking,96830.52,2273.19,347.34
+RP-00773,2025-01-04,Mumbai West,Current,Service Charges,Premium,Mobile Banking,58153.47,312.34,168.55
+RP-00774,2026-04-03,Delhi Central,Savings,Interest Income,SME,Mobile Banking,39697.91,2568.57,1665.29
+RP-00775,2026-06-24,Delhi Central,Fixed Deposit,Service Charges,Corporate,Branch,73088.58,262.79,108.88
+RP-00776,2026-08-30,Delhi Central,Current,Investment Income,Retail,ATM,38623.25,1138.79,391.89
+RP-00777,2025-09-28,Mumbai West,Fixed Deposit,Processing Fees,SME,Mobile Banking,129881.51,1388.18,480.83
+RP-00778,2025-03-17,Pune City,Savings,Service Charges,Corporate,Mobile Banking,37139.16,122.79,24.32
+RP-00779,2025-06-22,Nagpur Central,Savings,Investment Income,Premium,ATM,180806.1,7328.05,2074.43
+RP-00780,2026-06-27,Nagpur Central,Savings,Interest Income,Corporate,Internet Banking,36161.23,1994.69,800.0
+RP-00781,2026-07-15,Delhi Central,Fixed Deposit,Commissions,Corporate,Branch,61001.23,511.93,187.33
+RP-00782,2026-02-11,Nashik Main,Savings,Interest Income,SME,Branch,58051.57,4257.45,1798.85
+RP-00783,2025-03-20,Mumbai West,Savings,Service Charges,Corporate,Branch,304484.27,793.05,455.63
+RP-00784,2025-03-19,Mumbai West,Current,Commissions,SME,Internet Banking,130711.31,1761.5,462.61
+RP-00785,2025-11-02,Pune City,Fixed Deposit,Processing Fees,Retail,Mobile Banking,82456.51,544.39,89.19
+RP-00786,2026-01-11,Nashik Main,Savings,Processing Fees,Retail,Mobile Banking,150830.43,1414.52,239.21
+RP-00787,2025-01-21,Mumbai West,Fixed Deposit,Processing Fees,Corporate,Internet Banking,16463.26,156.58,33.99
+RP-00788,2026-03-14,Aurangabad,Fixed Deposit,Interest Income,Premium,Internet Banking,95162.04,7155.89,3114.54
+RP-00789,2025-12-14,Nagpur Central,Savings,Interest Income,SME,Branch,539224.38,23382.92,12956.3
+RP-00790,2025-01-08,Delhi Central,Recurring Deposit,Interest Income,Premium,Branch,110469.48,8204.57,4868.62
+RP-00791,2025-03-03,Nagpur Central,Recurring Deposit,Processing Fees,Premium,ATM,104581.94,1123.71,525.4
+RP-00792,2025-10-17,Mumbai West,Savings,Interest Income,Corporate,ATM,157299.85,8382.42,2947.02
+RP-00793,2026-04-07,Mumbai West,Savings,Interest Income,Premium,ATM,211348.66,11566.66,2628.61
+RP-00794,2026-06-11,Aurangabad,Savings,Commissions,SME,ATM,18072.62,264.47,92.75
+RP-00795,2025-10-03,Nashik Main,Savings,Interest Income,SME,Mobile Banking,23624.1,1170.53,370.13
+RP-00796,2025-07-08,Pune City,Current,Interest Income,Corporate,ATM,118036.31,8534.8,4992.97
+RP-00797,2026-09-10,Mumbai West,Recurring Deposit,Interest Income,Corporate,ATM,53763.76,4118.5,1620.05
+RP-00798,2025-10-20,Nashik Main,Recurring Deposit,Interest Income,Corporate,ATM,301107.15,13230.89,3481.02
+RP-00799,2025-07-21,Mumbai West,Savings,Service Charges,SME,Branch,75516.15,313.43,92.27
+RP-00800,2025-10-10,Nagpur Central,Current,Interest Income,Premium,Branch,19065.75,1305.1,284.82
+RP-00801,2025-01-08,Pune City,Savings,Interest Income,Retail,Mobile Banking,33596.87,1883.33,1147.5
+RP-00802,2025-07-12,Nashik Main,Current,Investment Income,Retail,Internet Banking,9535.49,421.66,73.86
+RP-00803,2025-11-25,Pune City,Savings,Commissions,SME,ATM,80901.96,741.64,116.01
+RP-00804,2026-08-09,Nashik Main,Recurring Deposit,Service Charges,Retail,Mobile Banking,84109.39,304.45,73.52
+RP-00805,2026-04-16,Nagpur Central,Fixed Deposit,Commissions,SME,ATM,68817.04,1027.36,570.63
+RP-00806,2026-05-14,Aurangabad,Savings,Investment Income,Corporate,ATM,246976.18,6772.27,2788.37
+RP-00807,2025-12-14,Pune City,Fixed Deposit,Interest Income,SME,ATM,273413.85,21769.9,10077.76
+RP-00808,2025-03-12,Nashik Main,Current,Processing Fees,Retail,Branch,85405.85,481.93,158.49
+RP-00809,2025-09-07,Delhi Central,Fixed Deposit,Processing Fees,SME,Branch,16082.88,127.69,23.54
+RP-00810,2026-09-29,Mumbai West,Current,Interest Income,Corporate,Branch,166823.12,7620.07,4405.0
+RP-00811,2025-01-29,Nagpur Central,Savings,Interest Income,Premium,Internet Banking,158269.76,11568.67,2845.28
+RP-00812,2026-07-15,Nagpur Central,Fixed Deposit,Interest Income,Premium,Internet Banking,128409.91,10044.53,1672.71
+RP-00813,2026-03-13,Mumbai West,Savings,Service Charges,Corporate,Mobile Banking,227352.69,1132.13,494.01
+RP-00814,2025-07-01,Nagpur Central,Current,Commissions,Retail,Branch,36676.67,588.39,112.76
+RP-00815,2026-05-12,Delhi Central,Savings,Service Charges,Retail,Internet Banking,544401.38,2439.81,482.79
+RP-00816,2026-06-18,Delhi Central,Fixed Deposit,Interest Income,SME,Internet Banking,43673.05,3373.41,1856.01
+RP-00817,2025-01-28,Delhi Central,Fixed Deposit,Interest Income,Retail,Mobile Banking,186621.82,12179.31,4820.63
+RP-00818,2025-03-09,Delhi Central,Savings,Processing Fees,Corporate,Mobile Banking,23523.48,242.56,65.67
+RP-00819,2026-03-01,Nashik Main,Current,Processing Fees,SME,Internet Banking,44769.17,394.19,127.84
+RP-00820,2026-09-30,Pune City,Fixed Deposit,Investment Income,Premium,Internet Banking,358223.85,15904.07,8184.56
+RP-00821,2025-01-16,Mumbai West,Savings,Commissions,SME,Internet Banking,79081.57,773.24,141.64
+RP-00822,2026-03-01,Pune City,Current,Investment Income,SME,ATM,201578.51,7039.14,1465.83
+RP-00823,2025-03-29,Delhi Central,Fixed Deposit,Commissions,Corporate,Mobile Banking,120742.09,1682.0,770.57
+RP-00824,2026-02-19,Mumbai West,Savings,Investment Income,Retail,Internet Banking,90290.32,2502.55,1134.87
+RP-00825,2026-02-02,Mumbai West,Fixed Deposit,Processing Fees,Premium,ATM,314667.81,2008.68,1277.99
+RP-00826,2025-02-27,Aurangabad,Current,Interest Income,Corporate,Branch,80727.94,7003.22,2362.01
+RP-00827,2026-03-11,Mumbai West,Fixed Deposit,Interest Income,Corporate,Mobile Banking,21728.34,1347.7,246.01
+RP-00828,2026-07-27,Mumbai West,Savings,Interest Income,SME,Branch,49873.54,2519.74,1055.19
+RP-00829,2026-07-05,Pune City,Savings,Interest Income,Premium,Mobile Banking,157709.97,9041.77,4242.16
+RP-00830,2025-01-19,Nagpur Central,Savings,Interest Income,Premium,Branch,138162.08,8335.4,1832.13
+RP-00831,2025-06-06,Nagpur Central,Recurring Deposit,Investment Income,Retail,Internet Banking,26055.93,990.53,422.39
+RP-00832,2025-06-03,Mumbai West,Recurring Deposit,Interest Income,Corporate,Branch,53332.91,4493.15,1118.27
+RP-00833,2025-10-17,Delhi Central,Fixed Deposit,Investment Income,Premium,Internet Banking,60206.58,2824.98,1616.92
+RP-00834,2025-04-02,Pune City,Savings,Service Charges,SME,Internet Banking,72355.8,320.16,181.71
+RP-00835,2026-06-30,Nashik Main,Current,Service Charges,Corporate,ATM,30652.62,139.77,50.99
+RP-00836,2026-05-11,Pune City,Fixed Deposit,Service Charges,Premium,Mobile Banking,57865.96,202.6,128.32
+RP-00837,2026-05-31,Pune City,Fixed Deposit,Interest Income,SME,Mobile Banking,53139.78,4317.65,2762.8
+RP-00838,2025-05-07,Nagpur Central,Savings,Service Charges,Corporate,Branch,190194.64,610.49,131.03
+RP-00839,2025-01-10,Nashik Main,Recurring Deposit,Interest Income,Corporate,Internet Banking,196369.45,9247.1,3087.21
+RP-00840,2026-08-04,Nashik Main,Savings,Investment Income,Retail,Branch,87208.85,4063.48,1829.22
+RP-00841,2025-07-04,Mumbai West,Savings,Interest Income,Retail,Branch,70739.98,5770.14,1110.28
+RP-00842,2026-02-23,Nashik Main,Recurring Deposit,Interest Income,Corporate,ATM,111183.32,6233.59,2127.7
+RP-00843,2026-08-04,Mumbai West,Current,Service Charges,Retail,Internet Banking,49311.43,221.43,62.13
+RP-00844,2025-01-24,Pune City,Savings,Service Charges,Premium,Branch,37242.01,145.53,91.1
+RP-00845,2025-01-04,Aurangabad,Current,Processing Fees,Corporate,Internet Banking,44391.89,311.17,110.71
+RP-00846,2025-01-04,Nashik Main,Recurring Deposit,Service Charges,Corporate,Mobile Banking,57549.97,195.84,104.06
+RP-00847,2025-04-10,Nagpur Central,Savings,Interest Income,SME,Branch,36718.91,1778.64,610.7
+RP-00848,2025-02-02,Mumbai West,Fixed Deposit,Service Charges,SME,Mobile Banking,113295.04,468.83,101.22
+RP-00849,2026-06-08,Mumbai West,Savings,Interest Income,SME,ATM,183552.92,11484.93,6679.36
+RP-00850,2026-01-22,Aurangabad,Savings,Interest Income,Corporate,Branch,25615.85,1679.23,252.24
+RP-00851,2026-09-18,Pune City,Current,Interest Income,SME,Mobile Banking,100846.96,5248.96,934.16
+RP-00852,2026-05-27,Delhi Central,Current,Interest Income,SME,ATM,81883.65,6956.57,2310.92
+RP-00853,2026-09-07,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,131963.73,9409.79,4643.25
+RP-00854,2025-06-02,Nagpur Central,Current,Processing Fees,Corporate,Branch,97636.05,999.57,320.72
+RP-00855,2025-07-03,Mumbai West,Fixed Deposit,Interest Income,Corporate,Mobile Banking,28693.92,1354.98,248.17
+RP-00856,2026-06-26,Delhi Central,Current,Interest Income,Corporate,Internet Banking,33757.88,2382.96,736.14
+RP-00857,2025-06-06,Pune City,Fixed Deposit,Processing Fees,SME,ATM,101215.79,1007.8,274.62
+RP-00858,2025-02-06,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,236679.88,13563.39,2071.26
+RP-00859,2026-03-03,Aurangabad,Current,Service Charges,SME,Branch,15032.06,50.0,20.87
+RP-00860,2026-05-27,Aurangabad,Current,Investment Income,SME,ATM,132437.7,3872.88,806.81
+RP-00861,2026-09-10,Nagpur Central,Current,Interest Income,Retail,ATM,271353.78,14834.5,4357.61
+RP-00862,2026-08-15,Mumbai West,Current,Investment Income,Premium,Internet Banking,86675.63,2921.52,1374.85
+RP-00863,2025-03-18,Mumbai West,Savings,Interest Income,SME,ATM,157577.41,8994.73,4610.32
+RP-00864,2026-05-08,Mumbai West,Savings,Interest Income,SME,ATM,54306.07,2964.73,835.25
+RP-00865,2026-06-24,Delhi Central,Savings,Service Charges,Corporate,Branch,89191.3,393.85,123.91
+RP-00866,2026-03-22,Nagpur Central,Savings,Service Charges,Premium,Mobile Banking,24890.05,68.41,18.71
+RP-00867,2026-06-08,Nashik Main,Recurring Deposit,Commissions,SME,Internet Banking,13457.72,143.45,90.15
+RP-00868,2026-06-19,Delhi Central,Current,Interest Income,Corporate,Mobile Banking,219992.98,16198.9,3972.94
+RP-00869,2025-10-12,Delhi Central,Current,Service Charges,Retail,Internet Banking,42734.18,132.15,31.93
+RP-00870,2025-01-26,Nashik Main,Current,Interest Income,Corporate,Internet Banking,67023.68,3505.49,1305.86
+RP-00871,2025-10-19,Delhi Central,Fixed Deposit,Interest Income,Retail,Branch,30379.52,1560.91,381.88
+RP-00872,2025-05-09,Mumbai West,Current,Interest Income,Retail,Internet Banking,29778.02,1259.38,287.58
+RP-00873,2025-03-14,Nashik Main,Current,Investment Income,Corporate,Branch,85155.81,2925.72,579.12
+RP-00874,2025-03-21,Nashik Main,Fixed Deposit,Interest Income,Retail,Internet Banking,53096.13,2337.43,1098.79
+RP-00875,2026-03-21,Nagpur Central,Savings,Commissions,Retail,Mobile Banking,136117.72,1373.79,626.51
+RP-00876,2025-11-18,Nagpur Central,Current,Service Charges,Retail,Branch,145024.45,781.02,371.05
+RP-00877,2025-12-11,Delhi Central,Current,Service Charges,Premium,ATM,129666.65,670.57,359.86
+RP-00878,2026-04-21,Pune City,Fixed Deposit,Service Charges,Corporate,Mobile Banking,120911.08,387.18,121.26
+RP-00879,2025-12-16,Mumbai West,Recurring Deposit,Commissions,SME,Branch,377415.87,3926.64,2392.16
+RP-00880,2026-02-06,Nashik Main,Fixed Deposit,Interest Income,Premium,Mobile Banking,39836.76,2523.6,1303.7
+RP-00881,2025-02-24,Nashik Main,Current,Interest Income,SME,ATM,94212.24,7600.18,4197.99
+RP-00882,2026-06-28,Nashik Main,Savings,Processing Fees,Premium,Branch,258535.0,2506.45,1279.5
+RP-00883,2025-10-14,Delhi Central,Current,Interest Income,SME,Mobile Banking,289195.68,13879.65,4569.57
+RP-00884,2025-04-10,Aurangabad,Fixed Deposit,Interest Income,Retail,Mobile Banking,29480.99,1412.51,411.77
+RP-00885,2026-06-03,Delhi Central,Recurring Deposit,Interest Income,Retail,ATM,75697.31,4633.53,1673.9
+RP-00886,2026-04-14,Nashik Main,Fixed Deposit,Interest Income,SME,Branch,313139.15,25627.1,5087.37
+RP-00887,2025-02-03,Delhi Central,Savings,Interest Income,Retail,Branch,152035.18,12525.4,4705.04
+RP-00888,2025-05-04,Nashik Main,Fixed Deposit,Interest Income,Retail,Internet Banking,116538.1,5493.04,942.44
+RP-00889,2025-01-11,Nashik Main,Recurring Deposit,Investment Income,SME,Branch,82040.48,3020.75,459.07
+RP-00890,2025-06-22,Aurangabad,Fixed Deposit,Interest Income,Premium,Internet Banking,71237.11,3514.36,2163.96
+RP-00891,2025-03-05,Delhi Central,Fixed Deposit,Investment Income,Retail,Mobile Banking,126119.63,4989.31,2468.06
+RP-00892,2026-03-29,Nagpur Central,Current,Investment Income,Retail,Internet Banking,79656.74,3600.69,1551.62
+RP-00893,2025-11-30,Delhi Central,Fixed Deposit,Interest Income,Premium,Branch,95206.95,5992.52,1920.91
+RP-00894,2026-09-18,Aurangabad,Savings,Service Charges,Retail,Internet Banking,105536.16,298.95,130.12
+RP-00895,2026-04-24,Delhi Central,Savings,Processing Fees,Premium,Internet Banking,55472.31,468.4,279.07
+RP-00896,2026-01-26,Aurangabad,Fixed Deposit,Service Charges,Corporate,Branch,155175.18,580.95,276.64
+RP-00897,2025-11-21,Delhi Central,Recurring Deposit,Interest Income,Premium,Mobile Banking,1175386.93,93027.05,41977.62
+RP-00898,2025-02-04,Pune City,Fixed Deposit,Interest Income,Corporate,Branch,21797.74,1258.51,478.36
+RP-00899,2025-02-14,Pune City,Savings,Interest Income,Corporate,Branch,130015.72,10668.81,3444.41
+RP-00900,2026-01-29,Pune City,Savings,Processing Fees,Retail,Internet Banking,51732.34,348.3,173.9
+RP-00901,2025-01-03,Pune City,Savings,Investment Income,Corporate,Mobile Banking,161263.05,4291.08,2748.39
+RP-00902,2025-01-28,Pune City,Fixed Deposit,Service Charges,Corporate,ATM,102700.66,355.15,128.7
+RP-00903,2025-05-20,Mumbai West,Fixed Deposit,Service Charges,Premium,Mobile Banking,188636.39,508.9,176.13
+RP-00904,2026-07-19,Pune City,Recurring Deposit,Investment Income,Retail,Internet Banking,268117.5,7947.14,2893.21
+RP-00905,2025-10-20,Nagpur Central,Savings,Service Charges,Retail,Internet Banking,116256.93,517.15,187.61
+RP-00906,2026-03-29,Nashik Main,Current,Interest Income,Retail,Internet Banking,258394.93,12590.0,8124.48
+RP-00907,2025-09-20,Aurangabad,Fixed Deposit,Commissions,Premium,ATM,13458.24,117.56,59.18
+RP-00908,2025-04-21,Nagpur Central,Savings,Interest Income,Retail,Internet Banking,381506.99,18416.69,6070.0
+RP-00909,2025-08-25,Nashik Main,Recurring Deposit,Interest Income,Premium,Internet Banking,135781.58,6215.89,2086.99
+RP-00910,2025-02-28,Nashik Main,Current,Processing Fees,SME,Internet Banking,246758.86,2491.76,910.49
+RP-00911,2026-05-07,Aurangabad,Savings,Investment Income,SME,Mobile Banking,35000.08,1605.83,270.35
+RP-00912,2025-04-28,Nagpur Central,Savings,Interest Income,Premium,Internet Banking,48720.03,2161.64,894.72
+RP-00913,2025-08-29,Aurangabad,Recurring Deposit,Processing Fees,Corporate,ATM,111753.13,1056.78,587.24
+RP-00914,2026-09-18,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Internet Banking,97296.45,7374.14,3541.68
+RP-00915,2026-01-13,Pune City,Fixed Deposit,Interest Income,Premium,Internet Banking,125568.7,11001.0,2741.56
+RP-00916,2025-10-20,Pune City,Fixed Deposit,Interest Income,Premium,Branch,248162.21,14412.79,7408.42
+RP-00917,2025-12-13,Delhi Central,Current,Service Charges,Corporate,Mobile Banking,22016.84,74.84,38.15
+RP-00918,2026-05-16,Pune City,Fixed Deposit,Commissions,SME,Branch,225877.07,2621.5,737.35
+RP-00919,2025-06-12,Aurangabad,Recurring Deposit,Interest Income,Premium,Branch,99413.14,8074.75,3725.99
+RP-00920,2026-02-11,Delhi Central,Savings,Interest Income,Corporate,Mobile Banking,83015.73,6259.47,2851.03
+RP-00921,2026-07-11,Delhi Central,Fixed Deposit,Interest Income,Premium,Mobile Banking,28269.88,1801.04,1026.4
+RP-00922,2026-01-01,Pune City,Savings,Interest Income,Premium,Internet Banking,151386.49,8080.65,1761.87
+RP-00923,2025-10-12,Nagpur Central,Savings,Processing Fees,Corporate,ATM,12682.88,117.59,29.09
+RP-00924,2025-04-03,Pune City,Current,Service Charges,SME,ATM,171293.7,855.21,336.09
+RP-00925,2025-06-08,Aurangabad,Fixed Deposit,Service Charges,Premium,Mobile Banking,27769.96,103.3,17.78
+RP-00926,2026-08-27,Pune City,Savings,Interest Income,Premium,Mobile Banking,103304.81,7507.23,2686.06
+RP-00927,2025-12-12,Nashik Main,Current,Processing Fees,Retail,Internet Banking,89206.26,663.8,361.18
+RP-00928,2025-07-12,Mumbai West,Fixed Deposit,Interest Income,Corporate,Mobile Banking,266760.74,17078.41,3831.66
+RP-00929,2025-09-24,Aurangabad,Savings,Interest Income,Corporate,ATM,84807.83,5608.63,2131.14
+RP-00930,2026-01-04,Nashik Main,Fixed Deposit,Investment Income,Corporate,ATM,54719.87,2284.84,1473.46
+RP-00931,2025-12-09,Nashik Main,Recurring Deposit,Service Charges,Premium,Internet Banking,64176.2,342.51,138.02
+RP-00932,2026-03-23,Aurangabad,Savings,Investment Income,SME,Branch,291253.81,9796.9,3910.55
+RP-00933,2025-06-14,Delhi Central,Savings,Investment Income,Premium,Internet Banking,155725.86,4848.79,2082.06
+RP-00934,2026-02-19,Mumbai West,Recurring Deposit,Service Charges,Corporate,ATM,71126.45,259.33,63.02
+RP-00935,2025-10-10,Nashik Main,Savings,Investment Income,Retail,Branch,80742.51,2101.75,469.91
+RP-00936,2026-08-24,Nashik Main,Savings,Interest Income,Corporate,Branch,26053.29,1452.75,709.93
+RP-00937,2025-04-11,Aurangabad,Recurring Deposit,Interest Income,Retail,Internet Banking,137338.38,6342.75,2206.54
+RP-00938,2025-04-05,Mumbai West,Recurring Deposit,Interest Income,Premium,Mobile Banking,22118.21,1365.12,402.65
+RP-00939,2025-10-22,Mumbai West,Fixed Deposit,Interest Income,Premium,Internet Banking,187030.5,9326.23,1545.32
+RP-00940,2025-11-21,Delhi Central,Current,Interest Income,Premium,Mobile Banking,110120.26,6388.24,3660.62
+RP-00941,2026-03-17,Delhi Central,Recurring Deposit,Interest Income,Corporate,ATM,750810.85,58831.88,9775.77
+RP-00942,2025-09-15,Nashik Main,Fixed Deposit,Service Charges,SME,Mobile Banking,38749.95,127.43,66.9
+RP-00943,2026-08-06,Nagpur Central,Fixed Deposit,Commissions,SME,Mobile Banking,90466.71,1170.63,399.18
+RP-00944,2025-10-30,Pune City,Fixed Deposit,Processing Fees,Premium,Branch,455223.85,4664.5,2095.97
+RP-00945,2025-03-24,Mumbai West,Fixed Deposit,Interest Income,Retail,Branch,271761.79,18492.11,5063.86
+RP-00946,2025-03-18,Aurangabad,Current,Service Charges,Premium,Branch,54623.52,171.66,39.09
+RP-00947,2026-09-14,Aurangabad,Savings,Interest Income,SME,ATM,119416.46,6918.61,2882.95
+RP-00948,2025-03-27,Aurangabad,Current,Interest Income,Corporate,Mobile Banking,98883.68,6834.03,3402.04
+RP-00949,2026-08-28,Nagpur Central,Current,Interest Income,Corporate,Branch,125449.99,8191.99,2029.54
+RP-00950,2025-06-27,Mumbai West,Savings,Interest Income,Retail,Mobile Banking,54509.03,2671.61,983.63
+RP-00951,2025-03-01,Aurangabad,Current,Interest Income,Retail,Internet Banking,91498.48,5725.9,2131.91
+RP-00952,2025-07-14,Delhi Central,Fixed Deposit,Commissions,Retail,ATM,25378.45,313.72,80.94
+RP-00953,2026-01-28,Nagpur Central,Current,Service Charges,Premium,ATM,110730.54,370.78,160.37
+RP-00954,2025-10-01,Delhi Central,Savings,Service Charges,Retail,Branch,144714.42,624.42,139.23
+RP-00955,2026-05-17,Nagpur Central,Savings,Interest Income,Corporate,ATM,81364.43,3697.39,1496.98
+RP-00956,2026-01-25,Pune City,Savings,Commissions,Retail,Mobile Banking,25014.4,265.84,54.95
+RP-00957,2025-09-13,Delhi Central,Fixed Deposit,Service Charges,Premium,ATM,228719.6,1109.74,435.87
+RP-00958,2026-02-09,Aurangabad,Current,Interest Income,Premium,Branch,134570.87,7273.21,2224.15
+RP-00959,2026-09-12,Delhi Central,Savings,Service Charges,SME,Internet Banking,53257.14,228.71,86.02
+RP-00960,2025-09-20,Nashik Main,Fixed Deposit,Processing Fees,Retail,ATM,77768.33,582.96,213.87
+RP-00961,2025-04-08,Nashik Main,Savings,Interest Income,SME,Branch,27568.55,1561.73,943.23
+RP-00962,2025-09-18,Nashik Main,Savings,Interest Income,Corporate,ATM,41291.06,3465.72,1368.85
+RP-00963,2026-06-20,Nashik Main,Fixed Deposit,Processing Fees,Corporate,Branch,62496.16,445.11,248.93
+RP-00964,2025-05-19,Nashik Main,Current,Interest Income,Corporate,ATM,280451.95,14869.21,3908.02
+RP-00965,2026-08-29,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,57320.99,4793.37,1562.84
+RP-00966,2026-01-11,Delhi Central,Fixed Deposit,Interest Income,Corporate,ATM,170106.78,12960.51,2430.68
+RP-00967,2026-01-19,Mumbai West,Recurring Deposit,Investment Income,Retail,ATM,62469.34,2464.67,888.2
+RP-00968,2025-07-22,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,121875.51,5423.93,2627.08
+RP-00969,2026-08-11,Aurangabad,Fixed Deposit,Interest Income,Premium,Mobile Banking,87536.74,4221.01,2402.11
+RP-00970,2025-01-24,Nashik Main,Fixed Deposit,Interest Income,Corporate,Internet Banking,207336.45,14781.94,6399.95
+RP-00971,2025-07-10,Nashik Main,Savings,Commissions,Premium,Branch,62655.73,598.94,281.52
+RP-00972,2025-09-24,Nagpur Central,Recurring Deposit,Processing Fees,Corporate,Mobile Banking,25935.06,167.63,40.0
+RP-00973,2025-11-01,Pune City,Current,Investment Income,SME,Branch,30495.77,1275.91,215.12
+RP-00974,2025-10-30,Mumbai West,Recurring Deposit,Interest Income,Corporate,ATM,62812.17,3470.97,1894.61
+RP-00975,2025-04-05,Mumbai West,Fixed Deposit,Interest Income,Corporate,Branch,34142.53,1553.73,362.83
+RP-00976,2025-05-24,Delhi Central,Current,Processing Fees,Retail,Mobile Banking,139899.59,756.02,147.87
+RP-00977,2025-03-02,Delhi Central,Savings,Interest Income,SME,Mobile Banking,66442.82,4147.0,2566.09
+RP-00978,2026-01-01,Aurangabad,Recurring Deposit,Commissions,Corporate,Mobile Banking,742973.43,9646.68,6094.39
+RP-00979,2025-08-12,Mumbai West,Current,Commissions,Retail,ATM,22537.65,340.29,155.9
+RP-00980,2025-12-27,Nagpur Central,Savings,Processing Fees,Retail,ATM,117370.19,683.15,231.81
+RP-00981,2026-01-12,Aurangabad,Savings,Investment Income,Retail,Internet Banking,37844.46,1043.31,591.16
+RP-00982,2026-03-24,Delhi Central,Fixed Deposit,Processing Fees,Corporate,ATM,64900.39,530.03,133.76
+RP-00983,2025-12-16,Mumbai West,Savings,Interest Income,Retail,Branch,111324.71,6547.78,2387.95
+RP-00984,2026-02-18,Aurangabad,Current,Processing Fees,SME,ATM,13676.5,108.07,35.5
+RP-00985,2026-01-10,Delhi Central,Fixed Deposit,Interest Income,Retail,Branch,120728.83,10177.16,6170.92
+RP-00986,2026-02-21,Nashik Main,Savings,Commissions,SME,Branch,497559.96,6158.34,3755.9
+RP-00987,2026-01-29,Pune City,Current,Interest Income,Retail,Branch,67142.83,4104.98,1951.68
+RP-00988,2025-07-21,Nagpur Central,Savings,Interest Income,Premium,Branch,123110.39,10743.78,2206.45
+RP-00989,2025-06-07,Aurangabad,Recurring Deposit,Processing Fees,SME,ATM,235904.76,1312.86,513.45
+RP-00990,2026-05-18,Nashik Main,Fixed Deposit,Interest Income,Retail,Mobile Banking,85874.27,7270.22,1982.33
+RP-00991,2025-08-07,Nagpur Central,Savings,Interest Income,Corporate,ATM,60245.54,3920.52,2322.74
+RP-00992,2025-12-17,Nagpur Central,Current,Service Charges,Premium,Mobile Banking,14265.85,57.21,12.54
+RP-00993,2025-05-06,Delhi Central,Current,Interest Income,Premium,Branch,170219.17,14332.35,2539.05
+RP-00994,2025-10-03,Pune City,Recurring Deposit,Processing Fees,Premium,Mobile Banking,89662.41,720.98,362.08
+RP-00995,2025-12-04,Pune City,Savings,Interest Income,SME,Branch,41740.15,2596.13,977.82
+RP-00996,2026-02-04,Nashik Main,Current,Interest Income,SME,Mobile Banking,109930.89,6007.53,3419.38
+RP-00997,2025-12-02,Mumbai West,Recurring Deposit,Interest Income,SME,Internet Banking,60106.41,4341.26,813.18
+RP-00998,2025-08-19,Delhi Central,Savings,Service Charges,SME,ATM,62996.71,264.27,145.49
+RP-00999,2026-09-06,Aurangabad,Current,Investment Income,Premium,Internet Banking,165271.93,4627.86,780.57
+RP-01000,2025-11-24,Mumbai West,Savings,Interest Income,Retail,Branch,31646.25,2358.54,386.88
+RP-01001,2026-05-31,Pune City,Fixed Deposit,Investment Income,Premium,Internet Banking,240438.11,9264.11,3526.46
+RP-01002,2026-04-16,Delhi Central,Savings,Processing Fees,Premium,Internet Banking,30090.56,223.42,58.23
+RP-01003,2025-12-23,Nashik Main,Recurring Deposit,Service Charges,Premium,Branch,56201.79,146.82,65.61
+RP-01004,2026-07-20,Delhi Central,Current,Service Charges,Corporate,ATM,506107.44,1948.73,317.46
+RP-01005,2025-03-23,Mumbai West,Savings,Service Charges,Premium,ATM,257365.25,673.52,112.94
+RP-01006,2026-08-11,Nagpur Central,Fixed Deposit,Commissions,Retail,Internet Banking,107254.89,904.16,464.35
+RP-01007,2026-06-27,Delhi Central,Fixed Deposit,Processing Fees,Premium,Mobile Banking,44380.23,337.8,86.17
+RP-01008,2025-11-18,Pune City,Fixed Deposit,Processing Fees,Corporate,Mobile Banking,62951.42,356.23,170.35
+RP-01009,2026-04-13,Delhi Central,Fixed Deposit,Interest Income,Premium,Mobile Banking,105059.7,5756.51,3021.95
+RP-01010,2025-11-28,Aurangabad,Savings,Interest Income,Retail,Branch,101915.03,7345.51,1319.74
+RP-01011,2025-06-21,Pune City,Fixed Deposit,Service Charges,Premium,Mobile Banking,91377.97,316.54,169.31
+RP-01012,2026-05-26,Aurangabad,Savings,Interest Income,Corporate,Branch,96162.27,8427.95,2395.31
+RP-01013,2025-06-06,Nagpur Central,Savings,Interest Income,Retail,Branch,82271.59,6906.02,2381.01
+RP-01014,2025-07-20,Mumbai West,Recurring Deposit,Interest Income,Corporate,Internet Banking,28978.75,1996.1,385.89
+RP-01015,2025-11-28,Mumbai West,Fixed Deposit,Interest Income,Retail,Branch,63637.99,5488.53,3124.7
+RP-01016,2026-06-19,Nashik Main,Savings,Service Charges,Retail,Mobile Banking,214793.08,1080.51,465.01
+RP-01017,2025-09-02,Nashik Main,Savings,Service Charges,Corporate,Mobile Banking,30850.73,107.76,43.35
+RP-01018,2025-11-12,Nashik Main,Recurring Deposit,Interest Income,Premium,Branch,84025.69,6415.92,4069.47
+RP-01019,2025-01-27,Mumbai West,Savings,Interest Income,Retail,ATM,49178.37,2383.96,756.32
+RP-01020,2025-03-15,Aurangabad,Savings,Interest Income,SME,ATM,108515.45,7964.72,4742.11
+RP-01021,2025-02-05,Nagpur Central,Savings,Interest Income,SME,Internet Banking,70945.11,4582.64,2336.43
+RP-01022,2025-02-15,Aurangabad,Savings,Service Charges,Corporate,Internet Banking,346550.77,917.36,563.5
+RP-01023,2026-07-09,Nagpur Central,Savings,Processing Fees,Retail,Branch,151841.98,1022.76,617.65
+RP-01024,2026-06-22,Nagpur Central,Recurring Deposit,Processing Fees,Corporate,ATM,32369.35,341.5,220.44
+RP-01025,2026-06-09,Aurangabad,Savings,Processing Fees,SME,ATM,174650.8,1217.08,262.69
+RP-01026,2025-02-05,Nagpur Central,Current,Investment Income,Premium,Mobile Banking,51100.31,1389.71,761.57
+RP-01027,2025-02-19,Aurangabad,Fixed Deposit,Service Charges,SME,Internet Banking,60448.87,188.91,104.32
+RP-01028,2025-06-29,Nagpur Central,Current,Processing Fees,SME,ATM,128894.07,1016.15,479.81
+RP-01029,2025-12-27,Nagpur Central,Fixed Deposit,Processing Fees,Retail,Internet Banking,64991.69,644.64,186.58
+RP-01030,2025-08-02,Delhi Central,Fixed Deposit,Interest Income,Premium,Branch,210855.31,16180.84,10235.58
+RP-01031,2025-11-08,Pune City,Fixed Deposit,Investment Income,Premium,Mobile Banking,51106.47,1709.66,431.19
+RP-01032,2025-04-21,Delhi Central,Fixed Deposit,Interest Income,SME,Branch,58331.38,3018.48,1206.75
+RP-01033,2026-04-12,Mumbai West,Fixed Deposit,Interest Income,SME,Mobile Banking,56505.02,2505.77,1029.23
+RP-01034,2025-07-20,Aurangabad,Fixed Deposit,Investment Income,Premium,ATM,61035.26,2080.35,480.38
+RP-01035,2025-02-12,Delhi Central,Fixed Deposit,Service Charges,SME,Branch,251277.41,1226.58,627.11
+RP-01036,2026-04-19,Nagpur Central,Savings,Interest Income,Retail,ATM,168463.91,12710.69,2471.39
+RP-01037,2026-07-30,Pune City,Fixed Deposit,Interest Income,Retail,Mobile Banking,422292.03,25692.81,12757.74
+RP-01038,2025-01-10,Nashik Main,Fixed Deposit,Interest Income,Corporate,Mobile Banking,678403.53,47019.45,27003.64
+RP-01039,2025-10-06,Delhi Central,Savings,Processing Fees,Retail,Internet Banking,41105.23,314.17,102.01
+RP-01040,2026-06-12,Pune City,Recurring Deposit,Interest Income,Retail,Branch,104804.95,7189.12,3628.42
+RP-01041,2026-03-27,Pune City,Savings,Investment Income,Retail,Branch,36323.85,1286.91,293.91
+RP-01042,2026-07-01,Mumbai West,Savings,Investment Income,Premium,Mobile Banking,50972.16,2010.02,1151.69
+RP-01043,2025-09-22,Pune City,Fixed Deposit,Processing Fees,Premium,Branch,57781.84,464.75,290.94
+RP-01044,2025-08-26,Pune City,Savings,Processing Fees,Premium,ATM,40191.8,420.7,95.23
+RP-01045,2026-03-29,Nagpur Central,Current,Interest Income,SME,Internet Banking,40372.16,2491.98,1235.85
+RP-01046,2025-04-09,Aurangabad,Savings,Interest Income,SME,ATM,87322.05,3752.59,1511.98
+RP-01047,2025-06-02,Aurangabad,Recurring Deposit,Service Charges,SME,ATM,35094.14,114.47,47.59
+RP-01048,2026-01-19,Nagpur Central,Current,Interest Income,Corporate,Mobile Banking,201956.56,13132.75,6608.99
+RP-01049,2026-03-03,Nashik Main,Fixed Deposit,Interest Income,Retail,ATM,45247.81,3024.64,1192.83
+RP-01050,2025-03-18,Nashik Main,Fixed Deposit,Interest Income,Corporate,Branch,1075325.13,72459.18,32618.46
+RP-01051,2025-11-21,Nashik Main,Fixed Deposit,Interest Income,Retail,Mobile Banking,67260.15,5028.51,1334.82
+RP-01052,2025-08-21,Delhi Central,Recurring Deposit,Interest Income,SME,Internet Banking,104947.45,5745.5,1949.18
+RP-01053,2025-11-17,Nashik Main,Fixed Deposit,Service Charges,SME,Mobile Banking,32825.47,146.46,85.33
+RP-01054,2026-09-04,Aurangabad,Current,Commissions,Corporate,Internet Banking,420911.55,5772.33,1183.05
+RP-01055,2025-02-18,Nagpur Central,Recurring Deposit,Processing Fees,Premium,ATM,255652.81,1918.21,860.87
+RP-01056,2026-09-28,Nagpur Central,Current,Commissions,Corporate,Mobile Banking,127055.4,1420.25,343.91
+RP-01057,2025-10-14,Nashik Main,Savings,Interest Income,SME,Mobile Banking,31420.56,1583.32,907.67
+RP-01058,2026-05-08,Delhi Central,Savings,Commissions,Corporate,Internet Banking,118074.0,1331.58,585.26
+RP-01059,2025-09-28,Mumbai West,Fixed Deposit,Processing Fees,Corporate,ATM,38054.84,365.56,128.5
+RP-01060,2025-07-18,Nashik Main,Savings,Interest Income,Retail,ATM,342149.13,28606.5,7864.28
+RP-01061,2026-05-07,Pune City,Current,Investment Income,Premium,ATM,196381.71,7323.77,2698.24
+RP-01062,2026-03-15,Mumbai West,Savings,Interest Income,Premium,Branch,107057.7,5981.46,3761.18
+RP-01063,2025-04-02,Aurangabad,Current,Interest Income,Retail,Branch,12445.08,912.15,369.06
+RP-01064,2026-03-27,Nashik Main,Savings,Interest Income,Retail,Internet Banking,42791.57,3249.02,1250.04
+RP-01065,2026-04-26,Nagpur Central,Fixed Deposit,Interest Income,Retail,Mobile Banking,177122.52,10160.75,5315.47
+RP-01066,2025-09-05,Delhi Central,Savings,Interest Income,Corporate,Internet Banking,276772.5,22102.48,7504.31
+RP-01067,2026-08-14,Delhi Central,Savings,Processing Fees,Retail,ATM,253417.69,1422.36,517.33
+RP-01068,2026-02-13,Mumbai West,Current,Commissions,Retail,Internet Banking,25509.06,201.27,64.1
+RP-01069,2025-08-01,Mumbai West,Current,Interest Income,Corporate,Mobile Banking,127557.11,6102.99,1375.98
+RP-01070,2025-01-07,Nashik Main,Fixed Deposit,Processing Fees,Retail,ATM,234026.1,1421.39,720.51
+RP-01071,2026-03-07,Aurangabad,Current,Interest Income,Retail,Mobile Banking,24110.79,1982.9,1163.0
+RP-01072,2025-05-14,Mumbai West,Savings,Commissions,Retail,Internet Banking,98054.74,1114.87,672.04
+RP-01073,2026-04-28,Nagpur Central,Recurring Deposit,Interest Income,Corporate,Branch,124587.81,6822.35,4027.93
+RP-01074,2025-12-02,Nagpur Central,Current,Interest Income,SME,Internet Banking,76446.78,4722.34,1775.09
+RP-01075,2025-10-25,Aurangabad,Savings,Processing Fees,SME,Mobile Banking,20448.45,151.55,44.26
+RP-01076,2025-04-15,Aurangabad,Fixed Deposit,Service Charges,Corporate,Branch,74843.65,257.77,120.88
+RP-01077,2026-03-30,Aurangabad,Fixed Deposit,Commissions,Retail,Branch,74741.47,669.56,420.05
+RP-01078,2025-04-16,Nagpur Central,Fixed Deposit,Processing Fees,Corporate,Internet Banking,87041.34,772.33,396.61
+RP-01079,2025-09-24,Pune City,Current,Service Charges,SME,Branch,61147.81,182.37,72.48
+RP-01080,2026-06-18,Mumbai West,Current,Interest Income,Corporate,Branch,67740.51,5252.04,2596.63
+RP-01081,2026-08-11,Pune City,Current,Interest Income,Corporate,Branch,95439.68,4908.16,2632.09
+RP-01082,2026-09-24,Mumbai West,Savings,Interest Income,Corporate,Branch,143786.73,10859.84,6620.53
+RP-01083,2026-09-04,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,76209.18,6013.22,3196.68
+RP-01084,2025-12-21,Pune City,Recurring Deposit,Interest Income,Retail,Mobile Banking,69689.05,3341.75,1225.07
+RP-01085,2025-05-08,Nagpur Central,Fixed Deposit,Processing Fees,Corporate,Internet Banking,106777.33,607.11,174.12
+RP-01086,2026-06-20,Mumbai West,Current,Interest Income,Retail,Internet Banking,19287.67,1648.24,659.2
+RP-01087,2026-05-27,Aurangabad,Savings,Processing Fees,SME,Internet Banking,148075.84,1153.96,362.45
+RP-01088,2026-09-24,Nashik Main,Fixed Deposit,Processing Fees,Corporate,ATM,98668.53,861.31,535.2
+RP-01089,2026-02-20,Pune City,Savings,Service Charges,Premium,Branch,102103.22,272.12,109.93
+RP-01090,2025-04-01,Pune City,Savings,Service Charges,Corporate,Internet Banking,223378.78,755.11,291.49
+RP-01091,2025-11-17,Nashik Main,Savings,Interest Income,Premium,Branch,18771.72,1224.77,396.95
+RP-01092,2025-10-13,Pune City,Fixed Deposit,Interest Income,Corporate,ATM,18439.33,1522.59,715.17
+RP-01093,2026-06-22,Delhi Central,Fixed Deposit,Processing Fees,SME,Mobile Banking,124583.73,837.21,343.28
+RP-01094,2025-09-08,Delhi Central,Savings,Processing Fees,Retail,Mobile Banking,98120.41,936.17,200.83
+RP-01095,2025-07-29,Nagpur Central,Savings,Interest Income,Corporate,Branch,114079.45,8257.15,4827.16
+RP-01096,2025-02-21,Delhi Central,Fixed Deposit,Interest Income,Premium,Internet Banking,66648.78,3165.47,1043.04
+RP-01097,2026-06-18,Nagpur Central,Current,Service Charges,SME,Mobile Banking,173633.25,594.08,217.6
+RP-01098,2026-04-27,Mumbai West,Fixed Deposit,Service Charges,Retail,ATM,218107.43,712.34,180.1
+RP-01099,2025-01-27,Aurangabad,Savings,Interest Income,Retail,Branch,148952.83,9292.42,3965.07
+RP-01100,2025-10-04,Pune City,Fixed Deposit,Interest Income,Corporate,Mobile Banking,79086.37,5627.6,2819.58
+RP-01101,2025-11-03,Pune City,Recurring Deposit,Commissions,Corporate,ATM,16456.31,188.27,111.19
+RP-01102,2025-10-27,Nagpur Central,Fixed Deposit,Interest Income,Retail,ATM,189823.65,10132.11,1781.26
+RP-01103,2026-08-10,Aurangabad,Savings,Commissions,Retail,ATM,278861.18,3805.17,2422.62
+RP-01104,2025-04-07,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Internet Banking,170736.15,11754.06,5899.47
+RP-01105,2025-07-15,Mumbai West,Savings,Processing Fees,SME,ATM,46737.58,378.96,110.71
+RP-01106,2025-04-26,Mumbai West,Savings,Interest Income,SME,Branch,175032.2,11810.49,2979.05
+RP-01107,2025-06-05,Delhi Central,Savings,Interest Income,SME,ATM,205140.47,10738.38,3200.51
+RP-01108,2026-08-02,Delhi Central,Recurring Deposit,Investment Income,Corporate,Internet Banking,371384.73,14640.19,8606.43
+RP-01109,2026-08-24,Aurangabad,Current,Processing Fees,Corporate,Mobile Banking,46878.13,345.49,102.16
+RP-01110,2025-01-29,Aurangabad,Fixed Deposit,Investment Income,Retail,Branch,81431.19,2577.7,983.16
+RP-01111,2026-02-08,Nashik Main,Current,Interest Income,Retail,Internet Banking,186312.61,9141.04,4596.74
+RP-01112,2025-05-29,Mumbai West,Current,Commissions,Corporate,Branch,103652.43,1328.14,778.29
+RP-01113,2025-05-03,Nagpur Central,Savings,Investment Income,Corporate,Internet Banking,38187.81,1432.63,686.64
+RP-01114,2025-07-06,Delhi Central,Fixed Deposit,Processing Fees,Retail,Branch,140424.3,997.81,525.4
+RP-01115,2025-05-05,Mumbai West,Savings,Interest Income,Retail,Mobile Banking,161435.73,13136.54,3108.94
+RP-01116,2025-11-09,Mumbai West,Current,Service Charges,Corporate,Branch,106379.53,528.42,311.08
+RP-01117,2026-09-28,Nagpur Central,Savings,Processing Fees,SME,Mobile Banking,118972.44,691.31,199.0
+RP-01118,2026-01-10,Pune City,Savings,Investment Income,Retail,Mobile Banking,79229.18,3151.61,675.04
+RP-01119,2026-04-07,Nashik Main,Current,Interest Income,Corporate,Branch,346811.64,20867.48,13316.0
+RP-01120,2025-11-11,Mumbai West,Savings,Interest Income,Retail,ATM,45908.78,4027.9,1010.28
+RP-01121,2025-01-09,Nashik Main,Savings,Interest Income,Retail,ATM,59920.7,3145.15,686.67
+RP-01122,2025-02-23,Pune City,Recurring Deposit,Service Charges,Corporate,Mobile Banking,99641.86,337.33,156.19
+RP-01123,2025-06-21,Nagpur Central,Savings,Investment Income,Retail,Branch,208378.4,6997.68,2165.3
+RP-01124,2025-06-05,Delhi Central,Savings,Interest Income,Retail,ATM,27645.9,1506.05,326.32
+RP-01125,2026-06-21,Mumbai West,Savings,Service Charges,Premium,Internet Banking,32410.83,147.07,66.26
+RP-01126,2026-06-23,Mumbai West,Savings,Investment Income,Retail,Internet Banking,17464.59,603.09,319.33
+RP-01127,2026-06-29,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,101497.65,5308.33,2901.53
+RP-01128,2026-02-11,Nashik Main,Savings,Interest Income,Premium,Branch,38156.07,2491.21,567.39
+RP-01129,2025-12-21,Nashik Main,Current,Service Charges,Premium,Mobile Banking,71191.76,362.27,155.21
+RP-01130,2026-02-19,Mumbai West,Fixed Deposit,Service Charges,Premium,Branch,173194.66,834.57,464.72
+RP-01131,2025-09-17,Delhi Central,Savings,Interest Income,SME,Internet Banking,57221.71,3716.36,856.78
+RP-01132,2026-03-04,Delhi Central,Recurring Deposit,Commissions,Premium,ATM,120161.23,1228.45,311.83
+RP-01133,2026-05-22,Pune City,Recurring Deposit,Processing Fees,Retail,Internet Banking,76539.54,475.11,71.84
+RP-01134,2026-05-02,Nashik Main,Savings,Investment Income,SME,Internet Banking,174782.42,7737.68,3190.38
+RP-01135,2026-01-27,Delhi Central,Savings,Commissions,Retail,Internet Banking,147836.0,2035.02,503.34
+RP-01136,2025-02-07,Mumbai West,Savings,Commissions,Corporate,ATM,54822.52,691.1,353.93
+RP-01137,2026-04-08,Nagpur Central,Savings,Processing Fees,Premium,Branch,85532.01,866.0,546.54
+RP-01138,2025-08-22,Nagpur Central,Current,Interest Income,Premium,Mobile Banking,239709.22,11454.96,2913.89
+RP-01139,2026-04-20,Aurangabad,Current,Processing Fees,Premium,Mobile Banking,137911.9,1244.23,590.45
+RP-01140,2025-12-11,Delhi Central,Current,Interest Income,Retail,Internet Banking,30109.09,1569.0,401.53
+RP-01141,2026-07-17,Nagpur Central,Savings,Service Charges,Premium,Mobile Banking,172348.76,506.29,80.5
+RP-01142,2025-08-04,Nashik Main,Savings,Interest Income,Corporate,ATM,39264.69,2490.76,1318.3
+RP-01143,2026-08-18,Mumbai West,Recurring Deposit,Processing Fees,SME,Mobile Banking,327956.45,2416.84,886.99
+RP-01144,2026-06-23,Pune City,Recurring Deposit,Interest Income,Retail,ATM,235739.82,20055.19,12502.27
+RP-01145,2025-07-31,Nashik Main,Savings,Interest Income,Retail,ATM,126298.4,7197.88,3002.55
+RP-01146,2025-11-04,Delhi Central,Fixed Deposit,Interest Income,Premium,Branch,112831.17,8950.68,2047.39
+RP-01147,2025-12-06,Pune City,Current,Service Charges,SME,ATM,82646.07,388.17,145.52
+RP-01148,2026-05-06,Nagpur Central,Fixed Deposit,Commissions,Corporate,ATM,175737.27,2356.74,592.59
+RP-01149,2026-03-16,Mumbai West,Current,Interest Income,Premium,Branch,72030.04,6059.76,3569.29
+RP-01150,2026-06-28,Pune City,Recurring Deposit,Commissions,SME,Mobile Banking,120599.98,1353.92,670.8
+RP-01151,2025-08-24,Aurangabad,Savings,Commissions,Retail,ATM,207138.77,2293.7,735.4
+RP-01152,2025-11-19,Nashik Main,Savings,Interest Income,SME,ATM,61234.4,3035.58,1256.46
+RP-01153,2025-10-02,Nagpur Central,Recurring Deposit,Service Charges,Retail,Mobile Banking,58468.08,197.16,95.57
+RP-01154,2026-08-04,Mumbai West,Savings,Interest Income,Retail,Internet Banking,35767.3,2942.93,1593.39
+RP-01155,2025-07-14,Aurangabad,Savings,Interest Income,Premium,Branch,39942.58,2549.71,484.63
+RP-01156,2026-01-10,Mumbai West,Fixed Deposit,Processing Fees,SME,Internet Banking,20865.74,148.39,23.93
+RP-01157,2025-03-18,Nashik Main,Fixed Deposit,Interest Income,Corporate,Internet Banking,183570.57,9560.92,1981.28
+RP-01158,2026-06-27,Pune City,Fixed Deposit,Commissions,Corporate,Mobile Banking,459354.43,5454.22,1895.33
+RP-01159,2025-09-03,Pune City,Fixed Deposit,Investment Income,Corporate,Mobile Banking,331548.57,13364.16,5123.19
+RP-01160,2025-08-06,Nagpur Central,Fixed Deposit,Commissions,Corporate,ATM,24780.89,252.97,55.21
+RP-01161,2026-01-07,Nagpur Central,Savings,Processing Fees,Retail,Mobile Banking,182796.08,1726.18,613.79
+RP-01162,2025-11-15,Nagpur Central,Fixed Deposit,Processing Fees,Corporate,Mobile Banking,330641.64,2885.45,1069.96
+RP-01163,2026-06-26,Nashik Main,Fixed Deposit,Investment Income,Premium,Mobile Banking,66950.68,2814.96,575.79
+RP-01164,2025-12-06,Nagpur Central,Fixed Deposit,Interest Income,Retail,Mobile Banking,107605.85,5774.82,3512.99
+RP-01165,2025-11-26,Nashik Main,Savings,Interest Income,Retail,Mobile Banking,17913.16,1271.15,571.47
+RP-01166,2025-03-08,Delhi Central,Savings,Processing Fees,Corporate,Internet Banking,123837.53,750.57,258.4
+RP-01167,2025-01-14,Aurangabad,Fixed Deposit,Interest Income,Premium,ATM,39973.59,2350.56,948.34
+RP-01168,2025-09-12,Nashik Main,Savings,Interest Income,SME,Internet Banking,116971.99,8797.27,2701.63
+RP-01169,2026-09-29,Nagpur Central,Savings,Interest Income,Premium,Branch,26185.93,1858.96,1072.93
+RP-01170,2026-08-09,Mumbai West,Fixed Deposit,Processing Fees,Retail,Mobile Banking,156596.78,979.05,428.34
+RP-01171,2026-02-06,Delhi Central,Current,Interest Income,Corporate,Internet Banking,235822.76,19173.47,7620.46
+RP-01172,2026-02-07,Mumbai West,Savings,Interest Income,Premium,Internet Banking,50731.24,2266.54,1372.26
+RP-01173,2025-09-07,Aurangabad,Savings,Interest Income,SME,ATM,37557.03,2603.92,1481.6
+RP-01174,2025-04-24,Aurangabad,Savings,Interest Income,Corporate,Mobile Banking,15793.92,1374.29,764.66
+RP-01175,2025-01-06,Pune City,Fixed Deposit,Commissions,Retail,Mobile Banking,78711.81,965.37,253.7
+RP-01176,2025-08-05,Nagpur Central,Current,Interest Income,Corporate,Internet Banking,60213.1,4737.6,1073.36
+RP-01177,2025-07-21,Nagpur Central,Savings,Service Charges,Corporate,Branch,26413.58,112.69,55.79
+RP-01178,2025-05-03,Pune City,Savings,Service Charges,Premium,Internet Banking,145083.68,695.33,267.23
+RP-01179,2025-06-15,Pune City,Savings,Interest Income,Retail,ATM,67341.04,4853.91,2387.43
+RP-01180,2025-01-16,Nashik Main,Savings,Commissions,SME,Internet Banking,39562.0,538.26,285.45
+RP-01181,2026-01-23,Nashik Main,Savings,Service Charges,Corporate,Mobile Banking,61612.09,199.49,59.38
+RP-01182,2026-08-15,Mumbai West,Current,Processing Fees,Premium,ATM,245391.18,2295.44,671.01
+RP-01183,2026-03-17,Aurangabad,Savings,Interest Income,Retail,Internet Banking,164801.4,8746.82,3458.63
+RP-01184,2025-10-13,Aurangabad,Savings,Interest Income,Corporate,Internet Banking,88386.79,7678.08,2201.88
+RP-01185,2025-09-26,Aurangabad,Current,Investment Income,Premium,ATM,167081.88,4733.56,2289.38
+RP-01186,2025-07-16,Delhi Central,Current,Commissions,Corporate,Branch,36798.96,360.19,188.51
+RP-01187,2025-04-01,Mumbai West,Savings,Investment Income,SME,ATM,101469.61,4443.1,1715.12
+RP-01188,2026-01-17,Aurangabad,Savings,Investment Income,Retail,Internet Banking,111884.68,3211.44,1643.94
+RP-01189,2025-12-28,Mumbai West,Savings,Interest Income,SME,Internet Banking,66213.45,3884.81,1574.2
+RP-01190,2025-01-05,Pune City,Savings,Commissions,Retail,Branch,142934.19,1972.92,999.16
+RP-01191,2025-09-23,Nagpur Central,Fixed Deposit,Processing Fees,Retail,ATM,50849.8,309.62,81.27
+RP-01192,2025-06-27,Nagpur Central,Savings,Commissions,SME,Branch,152260.42,1391.08,722.56
+RP-01193,2025-04-19,Delhi Central,Fixed Deposit,Interest Income,Retail,ATM,157799.41,10159.02,5156.33
+RP-01194,2026-03-25,Pune City,Fixed Deposit,Interest Income,Retail,ATM,8270.2,441.12,124.97
+RP-01195,2025-12-02,Delhi Central,Savings,Service Charges,Corporate,Mobile Banking,271511.52,885.08,378.8
+RP-01196,2026-02-09,Aurangabad,Savings,Commissions,Retail,Mobile Banking,7402.05,58.31,33.68
+RP-01197,2026-04-01,Mumbai West,Savings,Processing Fees,Retail,Branch,58475.22,425.38,116.88
+RP-01198,2026-09-19,Delhi Central,Savings,Interest Income,Corporate,Mobile Banking,235990.26,13387.82,6934.76
+RP-01199,2026-05-28,Delhi Central,Current,Interest Income,Premium,Branch,75380.68,3291.69,2063.84
+RP-01200,2026-01-31,Delhi Central,Savings,Investment Income,Corporate,ATM,28388.57,1077.92,628.56
+RP-01201,2026-07-15,Mumbai West,Fixed Deposit,Interest Income,Retail,Internet Banking,38961.28,2757.01,967.05
+RP-01202,2025-11-01,Pune City,Current,Interest Income,Retail,Branch,236302.94,10745.03,4873.99
+RP-01203,2026-09-21,Nagpur Central,Fixed Deposit,Processing Fees,Corporate,ATM,19278.03,134.47,86.85
+RP-01204,2026-05-01,Delhi Central,Fixed Deposit,Interest Income,Corporate,Branch,257723.46,21123.7,9172.3
+RP-01205,2026-02-20,Delhi Central,Current,Processing Fees,SME,Internet Banking,94198.85,796.94,165.38
+RP-01206,2026-07-31,Nashik Main,Recurring Deposit,Interest Income,Premium,Branch,35827.25,2185.28,377.43
+RP-01207,2025-11-25,Nagpur Central,Recurring Deposit,Commissions,Premium,Branch,60135.29,704.0,383.79
+RP-01208,2026-04-05,Aurangabad,Savings,Investment Income,Corporate,Branch,41579.37,1158.1,419.02
+RP-01209,2025-07-01,Pune City,Savings,Investment Income,Corporate,Mobile Banking,206136.0,8789.87,2403.21
+RP-01210,2026-09-07,Nashik Main,Savings,Processing Fees,Premium,Internet Banking,183976.56,1898.35,614.75
+RP-01211,2026-02-02,Nashik Main,Savings,Interest Income,Retail,ATM,22895.9,1916.05,1012.99
+RP-01212,2026-05-14,Nagpur Central,Current,Service Charges,Corporate,ATM,70048.75,226.05,86.49
+RP-01213,2025-10-21,Nagpur Central,Savings,Commissions,Premium,Internet Banking,47395.96,493.4,288.27
+RP-01214,2026-07-08,Nagpur Central,Current,Processing Fees,Retail,Internet Banking,296405.42,1807.92,935.53
+RP-01215,2025-02-17,Delhi Central,Fixed Deposit,Service Charges,Retail,Mobile Banking,31332.64,108.42,69.06
+RP-01216,2025-03-14,Delhi Central,Savings,Service Charges,SME,Mobile Banking,386000.81,1363.3,810.14
+RP-01217,2025-11-20,Mumbai West,Current,Service Charges,SME,ATM,95961.22,419.61,116.35
+RP-01218,2026-04-13,Mumbai West,Savings,Service Charges,Premium,Internet Banking,36766.99,115.12,55.2
+RP-01219,2026-06-01,Mumbai West,Fixed Deposit,Interest Income,SME,Internet Banking,55509.92,4667.42,748.05
+RP-01220,2025-10-08,Mumbai West,Fixed Deposit,Processing Fees,Corporate,Branch,49942.32,288.53,186.26
+RP-01221,2026-02-19,Nashik Main,Savings,Processing Fees,Premium,Mobile Banking,33408.79,175.01,49.09
+RP-01222,2025-12-19,Mumbai West,Fixed Deposit,Interest Income,Premium,Internet Banking,107002.0,8683.21,4188.76
+RP-01223,2026-09-06,Nashik Main,Savings,Commissions,Corporate,Mobile Banking,34761.71,476.64,273.87
+RP-01224,2026-02-22,Mumbai West,Fixed Deposit,Processing Fees,Premium,Internet Banking,15470.48,111.23,25.61
+RP-01225,2025-09-23,Nashik Main,Current,Interest Income,Corporate,ATM,71487.29,4957.3,2845.19
+RP-01226,2026-09-11,Delhi Central,Current,Commissions,Retail,Branch,21323.65,206.37,32.22
+RP-01227,2025-03-10,Pune City,Fixed Deposit,Service Charges,Corporate,ATM,52086.61,159.98,59.35
+RP-01228,2026-09-21,Nagpur Central,Fixed Deposit,Service Charges,SME,ATM,45581.74,178.64,68.96
+RP-01229,2025-04-09,Nashik Main,Fixed Deposit,Interest Income,SME,Mobile Banking,47073.54,2745.33,925.3
+RP-01230,2025-07-03,Nagpur Central,Current,Commissions,Corporate,ATM,540807.48,7013.15,3108.18
+RP-01231,2026-06-09,Pune City,Fixed Deposit,Interest Income,SME,Branch,103564.49,5403.56,3282.24
+RP-01232,2026-04-14,Aurangabad,Current,Processing Fees,Retail,Mobile Banking,121608.89,1083.83,339.77
+RP-01233,2026-09-12,Mumbai West,Fixed Deposit,Interest Income,Premium,Branch,21808.64,1682.37,739.62
+RP-01234,2026-04-24,Nashik Main,Fixed Deposit,Service Charges,Corporate,Internet Banking,56620.78,173.63,102.22
+RP-01235,2026-02-11,Aurangabad,Savings,Service Charges,Corporate,ATM,118540.18,322.76,173.16
+RP-01236,2025-08-10,Nagpur Central,Savings,Processing Fees,Premium,Internet Banking,41322.0,316.6,53.94
+RP-01237,2025-01-04,Mumbai West,Savings,Processing Fees,Corporate,Internet Banking,213598.51,2036.56,1265.51
+RP-01238,2025-03-21,Nagpur Central,Savings,Commissions,Corporate,Branch,35514.91,471.16,81.66
+RP-01239,2025-07-09,Mumbai West,Savings,Service Charges,Premium,ATM,77388.14,353.3,157.0
+RP-01240,2025-01-27,Pune City,Savings,Interest Income,SME,Branch,59985.38,3633.87,1590.46
+RP-01241,2025-11-21,Delhi Central,Current,Investment Income,Premium,Internet Banking,113512.99,3235.82,1757.68
+RP-01242,2026-05-11,Pune City,Savings,Service Charges,Corporate,Internet Banking,57272.93,234.19,52.51
+RP-01243,2026-09-07,Pune City,Savings,Investment Income,Retail,ATM,78412.64,2176.5,521.67
+RP-01244,2025-11-09,Nagpur Central,Fixed Deposit,Investment Income,Retail,ATM,80764.23,3274.39,1722.51
+RP-01245,2026-07-13,Nagpur Central,Savings,Investment Income,Premium,Internet Banking,52879.47,1458.19,327.73
+RP-01246,2026-09-21,Pune City,Current,Service Charges,Premium,Internet Banking,149093.63,509.23,195.91
+RP-01247,2026-07-03,Pune City,Fixed Deposit,Processing Fees,Premium,Mobile Banking,120889.25,971.54,501.15
+RP-01248,2025-10-24,Aurangabad,Recurring Deposit,Interest Income,Retail,Internet Banking,91553.44,5895.61,2804.08
+RP-01249,2025-07-27,Delhi Central,Current,Processing Fees,Premium,Internet Banking,68467.22,586.41,149.71
+RP-01250,2026-09-16,Delhi Central,Savings,Service Charges,Premium,Internet Banking,194281.31,743.1,224.4
+RP-01251,2025-06-04,Delhi Central,Savings,Processing Fees,Premium,Internet Banking,80784.54,836.04,530.46
+RP-01252,2025-09-20,Delhi Central,Recurring Deposit,Commissions,SME,Mobile Banking,76062.25,1129.94,422.98
+RP-01253,2025-02-17,Mumbai West,Fixed Deposit,Interest Income,Corporate,Branch,107902.85,8874.97,1528.53
+RP-01254,2026-05-22,Mumbai West,Fixed Deposit,Interest Income,SME,Branch,417524.57,29599.57,7689.75
+RP-01255,2026-02-19,Nashik Main,Fixed Deposit,Processing Fees,Retail,Mobile Banking,31593.2,276.63,88.86
+RP-01256,2025-02-24,Pune City,Savings,Interest Income,Corporate,Mobile Banking,189923.83,13288.69,8634.26
+RP-01257,2025-05-22,Nashik Main,Current,Interest Income,Retail,Internet Banking,19747.94,1225.11,369.18
+RP-01258,2025-12-21,Delhi Central,Fixed Deposit,Interest Income,Retail,ATM,118738.89,6756.93,1102.72
+RP-01259,2025-12-11,Pune City,Fixed Deposit,Commissions,Retail,Internet Banking,376555.38,4809.68,1954.94
+RP-01260,2026-05-27,Aurangabad,Savings,Processing Fees,SME,ATM,149547.34,799.03,153.26
+RP-01261,2025-06-19,Delhi Central,Current,Interest Income,Retail,Internet Banking,114122.91,4860.41,1395.1
+RP-01262,2026-08-13,Nashik Main,Savings,Interest Income,Premium,ATM,61305.08,4965.69,3208.79
+RP-01263,2025-10-11,Mumbai West,Recurring Deposit,Processing Fees,Premium,ATM,101355.57,553.4,277.98
+RP-01264,2026-06-09,Pune City,Savings,Interest Income,Premium,Branch,79677.83,5268.95,923.82
+RP-01265,2025-06-02,Pune City,Fixed Deposit,Service Charges,SME,Internet Banking,50610.78,218.74,81.88
+RP-01266,2025-01-24,Pune City,Savings,Commissions,Retail,Internet Banking,77157.63,730.27,172.21
+RP-01267,2025-02-05,Aurangabad,Fixed Deposit,Interest Income,Corporate,ATM,116847.39,9699.01,2051.07
+RP-01268,2025-08-26,Nashik Main,Fixed Deposit,Processing Fees,Corporate,Internet Banking,51424.27,322.15,142.88
+RP-01269,2026-09-01,Pune City,Savings,Interest Income,Retail,Branch,49744.76,4103.72,1653.09
+RP-01270,2025-02-01,Nashik Main,Fixed Deposit,Interest Income,Premium,Branch,31063.63,2390.85,1246.67
+RP-01271,2025-08-24,Aurangabad,Recurring Deposit,Commissions,SME,Branch,137601.39,1351.55,805.73
+RP-01272,2025-03-11,Nagpur Central,Fixed Deposit,Processing Fees,Premium,Branch,156925.24,948.48,259.26
+RP-01273,2026-08-18,Nagpur Central,Savings,Commissions,Retail,Branch,120199.89,1256.85,768.56
+RP-01274,2026-03-07,Delhi Central,Fixed Deposit,Interest Income,SME,ATM,224222.67,13533.35,5535.09
+RP-01275,2026-05-02,Aurangabad,Current,Interest Income,SME,Mobile Banking,106370.92,5683.74,1588.14
+RP-01276,2026-04-01,Nashik Main,Current,Processing Fees,Retail,Internet Banking,137751.87,1486.87,851.81
+RP-01277,2026-02-24,Delhi Central,Current,Processing Fees,Corporate,ATM,127805.11,828.95,139.07
+RP-01278,2026-05-09,Nashik Main,Fixed Deposit,Investment Income,Premium,Internet Banking,91326.02,3936.2,1691.6
+RP-01279,2025-01-06,Nashik Main,Savings,Interest Income,Corporate,Mobile Banking,62868.56,3111.36,1589.31
+RP-01280,2026-07-07,Pune City,Current,Commissions,SME,Mobile Banking,648248.72,10394.06,3014.16
+RP-01281,2026-04-18,Aurangabad,Savings,Commissions,Corporate,ATM,67227.77,651.73,379.14
+RP-01282,2026-04-17,Aurangabad,Savings,Processing Fees,SME,Internet Banking,56050.25,423.82,114.49
+RP-01283,2025-09-09,Pune City,Savings,Interest Income,SME,ATM,142758.31,9659.69,5505.42
+RP-01284,2026-05-26,Aurangabad,Savings,Processing Fees,Premium,Branch,122280.91,718.23,135.94
+RP-01285,2025-09-01,Aurangabad,Fixed Deposit,Interest Income,Corporate,Branch,29909.37,2375.26,546.22
+RP-01286,2025-02-01,Nagpur Central,Current,Commissions,SME,Branch,256344.24,2590.96,882.2
+RP-01287,2026-08-03,Nagpur Central,Savings,Processing Fees,SME,Internet Banking,91120.18,754.1,435.14
+RP-01288,2025-05-30,Nashik Main,Fixed Deposit,Investment Income,Premium,Internet Banking,38396.0,1390.55,309.11
+RP-01289,2025-03-07,Nashik Main,Recurring Deposit,Service Charges,Corporate,Mobile Banking,271160.59,1162.57,683.27
+RP-01290,2026-02-01,Nashik Main,Recurring Deposit,Processing Fees,Retail,Mobile Banking,168017.64,925.9,245.24
+RP-01291,2025-05-30,Mumbai West,Fixed Deposit,Service Charges,Premium,Internet Banking,33696.16,103.52,38.95
+RP-01292,2026-07-02,Delhi Central,Recurring Deposit,Processing Fees,Corporate,ATM,447130.34,2728.69,890.56
+RP-01293,2025-10-11,Mumbai West,Current,Investment Income,SME,ATM,172815.14,5210.42,1089.31
+RP-01294,2025-01-03,Pune City,Recurring Deposit,Interest Income,Premium,Mobile Banking,97863.93,4780.03,2973.92
+RP-01295,2026-08-31,Nagpur Central,Recurring Deposit,Investment Income,Premium,Internet Banking,381431.28,17292.98,6382.65
+RP-01296,2025-11-25,Delhi Central,Savings,Commissions,Premium,Branch,113029.39,1368.65,677.71
+RP-01297,2025-06-17,Aurangabad,Fixed Deposit,Commissions,SME,ATM,96387.27,1256.7,549.97
+RP-01298,2026-03-09,Mumbai West,Fixed Deposit,Processing Fees,Premium,Branch,56316.62,405.59,162.58
+RP-01299,2025-12-05,Pune City,Fixed Deposit,Commissions,Premium,Mobile Banking,161873.89,1638.24,750.79
+RP-01300,2025-01-19,Nagpur Central,Recurring Deposit,Interest Income,Premium,Internet Banking,148021.46,9642.79,5777.68
+RP-01301,2026-04-30,Nagpur Central,Savings,Service Charges,Corporate,ATM,99955.28,342.26,171.01
+RP-01302,2025-09-14,Nagpur Central,Current,Interest Income,SME,Branch,50438.58,2919.68,1215.29
+RP-01303,2026-03-23,Nashik Main,Fixed Deposit,Interest Income,Retail,Internet Banking,110242.79,6928.78,3274.49
+RP-01304,2026-07-26,Pune City,Fixed Deposit,Interest Income,Premium,Branch,93029.42,6071.18,2751.44
+RP-01305,2026-01-25,Nagpur Central,Recurring Deposit,Interest Income,Corporate,Branch,31778.55,2765.89,1013.87
+RP-01306,2026-03-05,Pune City,Recurring Deposit,Interest Income,Premium,Mobile Banking,28253.13,1480.78,684.69
+RP-01307,2025-06-12,Aurangabad,Fixed Deposit,Commissions,Corporate,Internet Banking,159592.72,1898.99,706.02
+RP-01308,2025-06-01,Mumbai West,Recurring Deposit,Interest Income,Corporate,Mobile Banking,10811.82,530.35,280.45
+RP-01309,2025-09-22,Nagpur Central,Savings,Service Charges,Retail,ATM,117547.64,420.82,266.99
+RP-01310,2026-06-29,Aurangabad,Recurring Deposit,Interest Income,SME,Internet Banking,65750.95,4923.93,3101.75
+RP-01311,2025-12-01,Mumbai West,Savings,Service Charges,Corporate,Mobile Banking,300141.59,926.99,519.45
+RP-01312,2025-08-11,Pune City,Current,Commissions,Retail,Mobile Banking,64896.7,823.11,371.12
+RP-01313,2026-05-13,Aurangabad,Savings,Interest Income,Retail,Mobile Banking,172916.06,10584.17,5553.16
+RP-01314,2026-06-29,Delhi Central,Current,Service Charges,Corporate,Branch,70447.51,193.34,46.21
+RP-01315,2026-07-30,Nashik Main,Savings,Investment Income,Retail,Internet Banking,108736.84,4959.52,1931.78
+RP-01316,2025-07-10,Nagpur Central,Savings,Commissions,Corporate,ATM,184667.29,2081.99,580.15
+RP-01317,2026-03-29,Pune City,Fixed Deposit,Interest Income,SME,Mobile Banking,66624.5,5191.29,787.77
+RP-01318,2026-01-12,Nashik Main,Fixed Deposit,Processing Fees,SME,Mobile Banking,230284.7,1734.36,1098.49
+RP-01319,2025-10-14,Delhi Central,Savings,Service Charges,Retail,ATM,42419.22,221.62,128.97
+RP-01320,2025-09-11,Delhi Central,Fixed Deposit,Interest Income,SME,Internet Banking,126804.77,7033.4,2861.54
+RP-01321,2025-03-15,Delhi Central,Savings,Commissions,Corporate,Mobile Banking,216261.53,2435.7,674.87
+RP-01322,2025-06-25,Aurangabad,Savings,Interest Income,Corporate,Branch,172997.4,13282.45,6594.57
+RP-01323,2025-12-17,Nashik Main,Savings,Commissions,SME,ATM,503318.35,5378.87,1976.2
+RP-01324,2026-07-20,Nashik Main,Current,Interest Income,Retail,Internet Banking,51589.66,3034.93,1674.29
+RP-01325,2026-07-07,Aurangabad,Fixed Deposit,Interest Income,Premium,Internet Banking,30568.43,2675.18,1738.22
+RP-01326,2025-04-30,Aurangabad,Current,Investment Income,Premium,Mobile Banking,42396.25,1541.64,500.32
+RP-01327,2026-03-10,Nashik Main,Fixed Deposit,Commissions,Premium,Branch,173056.98,2351.98,640.21
+RP-01328,2025-02-24,Nagpur Central,Current,Commissions,SME,Mobile Banking,150728.35,1990.38,564.65
+RP-01329,2026-03-07,Delhi Central,Fixed Deposit,Investment Income,Corporate,ATM,107679.89,4633.91,911.37
+RP-01330,2025-08-07,Nagpur Central,Recurring Deposit,Interest Income,Retail,Mobile Banking,38005.51,3096.04,1074.4
+RP-01331,2025-10-15,Mumbai West,Savings,Interest Income,Premium,Internet Banking,189441.81,12858.96,2040.88
+RP-01332,2026-04-03,Mumbai West,Savings,Interest Income,Retail,ATM,34856.71,1939.86,401.93
+RP-01333,2025-09-29,Delhi Central,Savings,Processing Fees,SME,Branch,264370.59,1408.48,402.61
+RP-01334,2026-05-31,Nagpur Central,Current,Interest Income,Premium,Branch,1119981.43,78628.69,18079.2
+RP-01335,2025-12-07,Mumbai West,Current,Investment Income,Corporate,Branch,134791.37,5792.52,2989.4
+RP-01336,2026-09-30,Mumbai West,Savings,Interest Income,Premium,ATM,162047.04,10168.38,2062.17
+RP-01337,2026-02-12,Nagpur Central,Recurring Deposit,Interest Income,SME,Internet Banking,64930.27,3229.9,1883.02
+RP-01338,2025-07-09,Pune City,Recurring Deposit,Interest Income,Retail,ATM,21190.72,1173.07,305.65
+RP-01339,2026-05-10,Mumbai West,Savings,Interest Income,Retail,ATM,59141.52,3871.08,790.84
+RP-01340,2025-09-18,Delhi Central,Savings,Interest Income,Retail,Mobile Banking,38989.16,3131.57,485.56
+RP-01341,2025-12-07,Mumbai West,Savings,Service Charges,Retail,Branch,28855.22,88.9,45.13
+RP-01342,2025-03-29,Delhi Central,Savings,Interest Income,SME,Mobile Banking,426772.32,29917.94,8326.41
+RP-01343,2025-03-18,Aurangabad,Fixed Deposit,Processing Fees,Retail,Internet Banking,124484.08,1172.5,474.57
+RP-01344,2026-01-02,Aurangabad,Current,Commissions,Retail,Mobile Banking,136316.47,2135.1,439.42
+RP-01345,2025-04-30,Delhi Central,Savings,Processing Fees,SME,Branch,75912.07,444.35,285.56
+RP-01346,2026-09-29,Aurangabad,Current,Service Charges,Corporate,ATM,85225.81,442.65,94.15
+RP-01347,2026-06-30,Aurangabad,Savings,Interest Income,Corporate,Mobile Banking,224104.58,15601.44,5553.53
+RP-01348,2026-03-24,Nagpur Central,Current,Interest Income,Retail,Internet Banking,96039.37,7407.99,4265.7
+RP-01349,2026-04-14,Aurangabad,Current,Interest Income,Premium,ATM,154985.97,6927.37,1887.32
+RP-01350,2026-01-15,Nagpur Central,Fixed Deposit,Investment Income,Corporate,Internet Banking,83566.36,2937.41,832.71
+RP-01351,2025-02-08,Aurangabad,Current,Service Charges,SME,Internet Banking,73804.14,320.56,177.67
+RP-01352,2025-09-08,Nashik Main,Recurring Deposit,Interest Income,SME,Branch,29855.46,1678.2,481.09
+RP-01353,2025-11-13,Aurangabad,Savings,Processing Fees,Premium,Internet Banking,18378.07,139.99,21.2
+RP-01354,2026-08-07,Nashik Main,Fixed Deposit,Commissions,SME,ATM,79037.08,984.49,358.31
+RP-01355,2025-05-21,Mumbai West,Savings,Service Charges,Retail,ATM,103571.99,429.53,67.12
+RP-01356,2025-11-14,Mumbai West,Savings,Processing Fees,SME,Branch,33083.48,179.79,108.75
+RP-01357,2025-08-08,Nashik Main,Recurring Deposit,Commissions,Retail,Branch,95865.01,1101.65,518.77
+RP-01358,2025-03-27,Mumbai West,Fixed Deposit,Service Charges,Retail,Branch,103330.69,330.52,145.93
+RP-01359,2025-03-07,Mumbai West,Savings,Service Charges,SME,ATM,15794.12,81.6,20.47
+RP-01360,2025-08-22,Mumbai West,Current,Interest Income,Retail,Mobile Banking,45349.03,3931.05,1965.42
+RP-01361,2025-02-22,Nashik Main,Fixed Deposit,Interest Income,SME,Internet Banking,139549.45,7798.57,3810.6
+RP-01362,2025-02-12,Pune City,Recurring Deposit,Investment Income,Retail,Mobile Banking,137173.24,3709.44,668.56
+RP-01363,2025-08-12,Nashik Main,Fixed Deposit,Processing Fees,Corporate,Internet Banking,37026.02,238.05,140.55
+RP-01364,2025-05-09,Pune City,Savings,Interest Income,Retail,ATM,112947.78,7227.27,3177.88
+RP-01365,2025-12-20,Pune City,Current,Processing Fees,Retail,Mobile Banking,235401.1,2376.9,1298.34
+RP-01366,2025-01-12,Mumbai West,Savings,Interest Income,Premium,ATM,191092.33,12421.32,3496.07
+RP-01367,2025-07-12,Nagpur Central,Savings,Commissions,Retail,Mobile Banking,91035.71,752.44,158.78
+RP-01368,2025-10-17,Nashik Main,Current,Interest Income,SME,Branch,66318.23,2922.3,1464.73
+RP-01369,2026-09-07,Aurangabad,Fixed Deposit,Commissions,Corporate,Branch,57818.1,561.42,307.06
+RP-01370,2026-02-09,Delhi Central,Savings,Processing Fees,SME,Mobile Banking,146920.49,1457.38,499.91
+RP-01371,2026-07-16,Pune City,Fixed Deposit,Interest Income,SME,Internet Banking,116522.35,8218.01,1330.05
+RP-01372,2025-08-08,Nashik Main,Fixed Deposit,Interest Income,Retail,ATM,168550.96,11438.64,6395.65
+RP-01373,2025-10-14,Nashik Main,Fixed Deposit,Commissions,SME,ATM,110425.1,1157.18,292.82
+RP-01374,2025-09-26,Aurangabad,Savings,Interest Income,Premium,Internet Banking,197985.56,16737.47,5347.89
+RP-01375,2026-07-21,Nashik Main,Savings,Interest Income,Corporate,Mobile Banking,106980.69,6131.98,2845.95
+RP-01376,2026-09-04,Aurangabad,Savings,Service Charges,Premium,Branch,192333.36,949.71,189.92
+RP-01377,2026-09-06,Delhi Central,Savings,Interest Income,Corporate,ATM,206943.14,17179.1,3195.28
+RP-01378,2026-04-25,Nagpur Central,Savings,Interest Income,Premium,Mobile Banking,49819.03,3200.46,521.2
+RP-01379,2025-11-17,Mumbai West,Savings,Interest Income,SME,ATM,21228.03,1760.66,1071.04
+RP-01380,2025-12-12,Nashik Main,Savings,Commissions,Corporate,Internet Banking,366578.85,3711.66,1134.62
+RP-01381,2026-09-18,Nashik Main,Savings,Interest Income,Corporate,ATM,122781.29,8865.88,4258.54
+RP-01382,2025-07-01,Mumbai West,Recurring Deposit,Interest Income,Premium,ATM,22987.07,1063.21,685.36
+RP-01383,2025-08-10,Pune City,Fixed Deposit,Interest Income,Corporate,Internet Banking,53812.09,3433.97,1664.53
+RP-01384,2026-07-27,Nashik Main,Savings,Interest Income,SME,Internet Banking,190249.79,9919.36,4092.2
+RP-01385,2025-09-04,Aurangabad,Recurring Deposit,Interest Income,Retail,Branch,77829.41,3510.55,1440.94
+RP-01386,2025-05-30,Nagpur Central,Savings,Interest Income,Premium,Branch,63879.12,2709.72,917.13
+RP-01387,2025-12-24,Nashik Main,Current,Interest Income,SME,Internet Banking,324730.08,18518.13,8331.12
+RP-01388,2025-07-27,Delhi Central,Fixed Deposit,Interest Income,Premium,Internet Banking,40530.33,2799.58,1762.04
+RP-01389,2026-07-23,Nashik Main,Current,Commissions,Corporate,Internet Banking,50089.65,582.24,316.75
+RP-01390,2026-08-03,Delhi Central,Savings,Interest Income,Retail,Mobile Banking,118146.25,6613.89,2394.98
+RP-01391,2025-07-15,Mumbai West,Savings,Interest Income,Corporate,Internet Banking,137569.8,12016.67,3799.94
+RP-01392,2025-12-04,Nagpur Central,Current,Investment Income,SME,ATM,150526.07,6889.33,4076.87
+RP-01393,2026-09-20,Aurangabad,Fixed Deposit,Commissions,Retail,Branch,214175.78,1896.63,413.26
+RP-01394,2026-04-19,Pune City,Current,Service Charges,SME,Mobile Banking,116867.0,439.69,252.73
+RP-01395,2025-05-18,Nagpur Central,Current,Interest Income,Corporate,ATM,149638.3,10739.92,2980.74
+RP-01396,2026-01-12,Pune City,Savings,Interest Income,Retail,Branch,79195.29,5989.05,3041.33
+RP-01397,2026-01-31,Delhi Central,Current,Interest Income,Corporate,Mobile Banking,104119.4,6134.71,3393.17
+RP-01398,2026-02-21,Aurangabad,Savings,Interest Income,Premium,Mobile Banking,108164.02,8242.73,3202.29
+RP-01399,2025-01-16,Pune City,Fixed Deposit,Interest Income,Retail,Internet Banking,118519.57,5676.95,1397.34
+RP-01400,2025-07-11,Nashik Main,Fixed Deposit,Processing Fees,Retail,Mobile Banking,190357.44,1343.57,769.04
+RP-01401,2026-06-30,Mumbai West,Current,Interest Income,Retail,ATM,158240.9,11843.97,3952.97
+RP-01402,2025-06-03,Pune City,Fixed Deposit,Processing Fees,Corporate,Branch,102496.55,892.11,276.86
+RP-01403,2025-07-11,Delhi Central,Savings,Interest Income,Premium,Mobile Banking,49624.65,3987.0,1614.77
+RP-01404,2025-07-25,Aurangabad,Savings,Interest Income,Premium,Internet Banking,104560.44,4640.6,1705.62
+RP-01405,2025-04-24,Mumbai West,Current,Commissions,Retail,Branch,96392.62,893.07,438.97
+RP-01406,2025-04-10,Mumbai West,Current,Commissions,SME,ATM,116332.1,954.78,208.71
+RP-01407,2025-08-10,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,644059.58,32841.37,12080.53
+RP-01408,2026-07-12,Mumbai West,Recurring Deposit,Processing Fees,SME,ATM,63246.38,330.4,196.87
+RP-01409,2025-01-01,Mumbai West,Savings,Interest Income,SME,Mobile Banking,141343.12,9214.38,1548.3
+RP-01410,2025-06-30,Mumbai West,Savings,Interest Income,Corporate,Mobile Banking,244799.0,16227.31,6144.78
+RP-01411,2025-02-08,Mumbai West,Fixed Deposit,Service Charges,Premium,ATM,107291.17,476.6,228.89
+RP-01412,2025-12-25,Nashik Main,Savings,Interest Income,Premium,Branch,720116.55,43036.7,25557.58
+RP-01413,2025-06-09,Nagpur Central,Savings,Interest Income,Retail,Mobile Banking,71586.84,3034.99,1356.32
+RP-01414,2026-05-21,Mumbai West,Recurring Deposit,Processing Fees,Retail,Mobile Banking,130024.2,1166.81,656.03
+RP-01415,2026-01-09,Mumbai West,Fixed Deposit,Interest Income,SME,Mobile Banking,50061.88,2238.78,585.09
+RP-01416,2026-05-16,Pune City,Recurring Deposit,Interest Income,SME,Mobile Banking,73218.54,5979.08,1951.6
+RP-01417,2026-02-10,Mumbai West,Savings,Interest Income,SME,Internet Banking,121977.74,5279.29,3278.79
+RP-01418,2025-10-07,Mumbai West,Savings,Investment Income,Corporate,Branch,202674.89,7244.95,4296.16
+RP-01419,2026-07-04,Mumbai West,Current,Processing Fees,Corporate,ATM,129473.38,1322.12,567.16
+RP-01420,2025-10-31,Delhi Central,Recurring Deposit,Interest Income,Premium,ATM,287865.21,19660.7,7623.32
+RP-01421,2026-08-30,Nashik Main,Savings,Interest Income,Corporate,Branch,91060.51,6368.13,2391.45
+RP-01422,2026-09-27,Nashik Main,Savings,Processing Fees,SME,ATM,74433.15,671.17,120.4
+RP-01423,2026-01-11,Pune City,Savings,Interest Income,Retail,Mobile Banking,983022.55,47007.75,28025.48
+RP-01424,2026-03-07,Delhi Central,Fixed Deposit,Processing Fees,SME,Branch,138012.84,1239.3,692.86
+RP-01425,2025-06-13,Nagpur Central,Fixed Deposit,Service Charges,Premium,Mobile Banking,53553.73,271.25,102.57
+RP-01426,2026-06-04,Nashik Main,Fixed Deposit,Interest Income,Premium,ATM,54714.05,4736.98,1372.4
+RP-01427,2026-03-05,Pune City,Savings,Interest Income,SME,ATM,44299.21,2764.66,888.73
+RP-01428,2026-07-30,Aurangabad,Fixed Deposit,Interest Income,Retail,Internet Banking,218837.33,12676.15,2682.02
+RP-01429,2025-06-20,Mumbai West,Current,Interest Income,Retail,ATM,72423.01,5542.21,2831.49
+RP-01430,2026-05-18,Pune City,Savings,Interest Income,Retail,Mobile Banking,110002.47,7364.75,3154.58
+RP-01431,2025-10-28,Nagpur Central,Savings,Commissions,Corporate,ATM,93528.14,931.67,248.8
+RP-01432,2025-04-29,Aurangabad,Current,Interest Income,Corporate,Internet Banking,183830.34,9206.81,4248.97
+RP-01433,2025-04-20,Mumbai West,Savings,Processing Fees,Corporate,Branch,48062.98,295.75,189.16
+RP-01434,2025-12-25,Pune City,Recurring Deposit,Service Charges,Retail,Branch,39567.51,153.75,32.47
+RP-01435,2025-07-23,Delhi Central,Current,Interest Income,SME,Mobile Banking,119449.95,5971.38,2264.6
+RP-01436,2025-03-07,Nagpur Central,Savings,Interest Income,Retail,Branch,164524.6,7098.78,2818.78
+RP-01437,2025-09-30,Mumbai West,Fixed Deposit,Interest Income,SME,Mobile Banking,130960.69,5843.47,1363.86
+RP-01438,2026-02-21,Nagpur Central,Fixed Deposit,Service Charges,Corporate,ATM,49610.82,258.16,107.34
+RP-01439,2025-07-23,Nagpur Central,Savings,Interest Income,SME,Branch,175582.12,8001.23,3624.47
+RP-01440,2026-09-02,Nagpur Central,Fixed Deposit,Service Charges,Corporate,Internet Banking,52455.38,147.13,33.65
+RP-01441,2026-05-13,Pune City,Savings,Commissions,SME,ATM,63366.6,734.42,166.98
+RP-01442,2025-11-24,Delhi Central,Savings,Service Charges,Corporate,Mobile Banking,44251.28,145.42,84.08
+RP-01443,2026-08-20,Mumbai West,Fixed Deposit,Investment Income,SME,Internet Banking,298338.67,13823.82,4225.86
+RP-01444,2025-10-04,Delhi Central,Current,Service Charges,SME,Mobile Banking,169127.53,871.14,405.22
+RP-01445,2025-03-31,Pune City,Savings,Commissions,Retail,Mobile Banking,165089.72,1848.98,856.79
+RP-01446,2025-01-23,Aurangabad,Savings,Commissions,Corporate,ATM,284967.3,3296.88,1877.86
+RP-01447,2026-08-22,Nagpur Central,Current,Service Charges,Premium,Internet Banking,1078144.28,3935.57,2046.29
+RP-01448,2026-09-05,Nagpur Central,Savings,Commissions,Corporate,Mobile Banking,23090.07,187.45,106.9
+RP-01449,2026-04-17,Nagpur Central,Recurring Deposit,Investment Income,Corporate,ATM,52700.48,1577.05,729.55
+RP-01450,2025-03-07,Delhi Central,Current,Processing Fees,Premium,ATM,58468.95,344.21,128.98
+RP-01451,2025-07-07,Aurangabad,Fixed Deposit,Service Charges,Retail,ATM,47896.77,138.26,47.95
+RP-01452,2025-01-27,Aurangabad,Savings,Processing Fees,Premium,ATM,39499.93,329.46,111.86
+RP-01453,2025-02-02,Delhi Central,Fixed Deposit,Commissions,Retail,Mobile Banking,76519.04,660.33,237.19
+RP-01454,2025-06-06,Pune City,Savings,Interest Income,Corporate,Mobile Banking,35097.56,1647.25,353.59
+RP-01455,2026-01-01,Aurangabad,Savings,Commissions,Premium,Branch,131240.4,1553.4,562.3
+RP-01456,2025-02-11,Nashik Main,Savings,Commissions,Premium,Internet Banking,103150.42,1187.79,409.46
+RP-01457,2026-09-21,Nashik Main,Savings,Investment Income,SME,ATM,148579.34,3881.2,649.27
+RP-01458,2025-10-18,Nashik Main,Recurring Deposit,Interest Income,Premium,Internet Banking,151989.87,6452.34,1855.47
+RP-01459,2025-06-18,Mumbai West,Fixed Deposit,Service Charges,Corporate,Internet Banking,164811.2,517.56,272.21
+RP-01460,2025-11-26,Nagpur Central,Fixed Deposit,Service Charges,Retail,ATM,71869.15,234.33,102.86
+RP-01461,2026-05-20,Nagpur Central,Current,Investment Income,Retail,Branch,598973.05,25370.15,14031.82
+RP-01462,2025-07-19,Nashik Main,Current,Investment Income,Premium,Mobile Banking,120483.3,5443.22,2293.47
+RP-01463,2025-01-31,Nashik Main,Fixed Deposit,Processing Fees,Premium,Internet Banking,20269.81,151.48,87.41
+RP-01464,2025-02-02,Aurangabad,Fixed Deposit,Processing Fees,Premium,Branch,42107.48,314.46,172.34
+RP-01465,2026-06-28,Nashik Main,Current,Interest Income,SME,ATM,22484.3,1678.86,334.33
+RP-01466,2025-03-13,Pune City,Fixed Deposit,Investment Income,SME,Branch,100181.06,3817.86,2437.72
+RP-01467,2026-02-10,Mumbai West,Savings,Interest Income,Premium,ATM,89006.58,4506.26,709.17
+RP-01468,2025-09-03,Mumbai West,Recurring Deposit,Service Charges,Retail,Internet Banking,66292.9,192.35,86.25
+RP-01469,2026-05-12,Delhi Central,Savings,Commissions,Premium,ATM,545406.79,6259.06,3419.05
+RP-01470,2025-02-08,Nashik Main,Savings,Interest Income,Corporate,ATM,157414.14,10696.24,3379.45
+RP-01471,2026-07-27,Nashik Main,Recurring Deposit,Interest Income,Corporate,Internet Banking,182989.42,8886.19,3992.43
+RP-01472,2026-03-22,Aurangabad,Savings,Interest Income,SME,ATM,44738.4,2487.18,823.41
+RP-01473,2025-10-14,Mumbai West,Savings,Commissions,Premium,Mobile Banking,42223.27,437.85,78.95
+RP-01474,2025-05-13,Delhi Central,Savings,Processing Fees,Corporate,Internet Banking,101852.88,678.67,104.67
+RP-01475,2026-09-16,Aurangabad,Current,Interest Income,Retail,ATM,114354.22,7228.86,1427.2
+RP-01476,2025-07-12,Delhi Central,Recurring Deposit,Service Charges,Corporate,Branch,20376.45,90.24,17.98
+RP-01477,2025-11-09,Aurangabad,Fixed Deposit,Interest Income,Premium,Mobile Banking,84688.83,5540.96,2523.6
+RP-01478,2025-09-09,Nashik Main,Current,Commissions,Retail,Branch,99903.63,948.31,391.59
+RP-01479,2025-05-28,Nagpur Central,Recurring Deposit,Interest Income,Corporate,Internet Banking,82217.48,3858.77,1457.58
+RP-01480,2025-09-23,Nashik Main,Fixed Deposit,Interest Income,Retail,ATM,49445.1,3938.06,1953.12
+RP-01481,2025-04-07,Nagpur Central,Recurring Deposit,Interest Income,Corporate,Branch,62404.65,3997.54,633.26
+RP-01482,2025-01-02,Nashik Main,Savings,Processing Fees,Premium,Internet Banking,84937.39,471.23,134.53
+RP-01483,2025-07-05,Aurangabad,Current,Processing Fees,SME,Mobile Banking,106636.38,708.65,381.75
+RP-01484,2025-03-13,Nashik Main,Savings,Service Charges,Retail,ATM,165061.41,800.76,484.45
+RP-01485,2025-09-22,Pune City,Savings,Processing Fees,Retail,Branch,247391.6,2327.87,859.38
+RP-01486,2026-07-05,Nagpur Central,Fixed Deposit,Interest Income,Corporate,Branch,76864.89,6310.58,1203.69
+RP-01487,2025-04-14,Aurangabad,Savings,Interest Income,Premium,Branch,66987.9,4665.37,2562.99
+RP-01488,2025-01-01,Aurangabad,Current,Interest Income,SME,Mobile Banking,143201.4,8805.77,5218.17
+RP-01489,2025-03-12,Mumbai West,Fixed Deposit,Investment Income,Premium,Mobile Banking,165912.89,5508.73,1965.68
+RP-01490,2025-11-21,Aurangabad,Savings,Interest Income,SME,ATM,68249.79,3485.99,947.07
+RP-01491,2025-06-25,Aurangabad,Current,Investment Income,Retail,Mobile Banking,193268.26,7478.43,1286.18
+RP-01492,2025-11-09,Nashik Main,Fixed Deposit,Interest Income,Corporate,Branch,226986.89,15632.73,6965.03
+RP-01493,2025-01-19,Nagpur Central,Recurring Deposit,Interest Income,Premium,Internet Banking,295946.36,14589.07,8825.44
+RP-01494,2025-08-01,Delhi Central,Savings,Interest Income,SME,Branch,447563.08,36945.29,18064.18
+RP-01495,2025-09-19,Mumbai West,Recurring Deposit,Interest Income,Premium,Mobile Banking,47265.99,2789.42,860.88
+RP-01496,2025-10-03,Aurangabad,Fixed Deposit,Commissions,Corporate,Internet Banking,99888.86,820.87,386.99
+RP-01497,2025-12-18,Delhi Central,Fixed Deposit,Processing Fees,SME,Mobile Banking,99666.61,701.27,396.94
+RP-01498,2026-05-14,Mumbai West,Savings,Interest Income,Corporate,Internet Banking,90820.24,7431.68,2882.86
+RP-01499,2025-10-26,Nashik Main,Fixed Deposit,Service Charges,SME,Mobile Banking,56847.44,293.76,164.47
+RP-01500,2026-06-21,Nagpur Central,Fixed Deposit,Service Charges,Retail,ATM,27924.85,110.95,38.38

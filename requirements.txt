@@ -1,0 +1,14 @@
+
+streamlit>=1.40.0
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+openpyxl>=3.1.0
+
+
+run the project 
+
+
+pip install -r requirements.txt
+python generate_sample_data.py
+streamlit run app.py
